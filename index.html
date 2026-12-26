@@ -3,20 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0f172a">
-    <meta name="description" content="Centro de Comando de Prompts IA para NotebookLM — EduConnectRuben">
+
+    <!-- SEO y Descripción -->
+    <title>EduConnect - Centro de Comando de Prompts</title>
+    <meta name="description" content="Centro de Comando de Prompts IA para NotebookLM — EduConnectRuben. Genera prompts para Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionarios.">
+    <meta name="author" content="EduConnectRuben">
+    <meta name="keywords" content="prompts NotebookLM, EduConnectRuben, IA educación, prompts educativos, BTH Bolivia">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
     <meta property="og:title" content="EduConnectRuben — Centro de Comando de Prompts">
     <meta property="og:description" content="Generador de prompts optimizados para NotebookLM: Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionarios.">
     <meta property="og:image" content="images/og-preview.png">
-    <meta property="og:type" content="website">
-    <title>EduConnect - Centro de Comando de Prompts</title>
+    <meta property="og:locale" content="es_BO">
+    <meta property="og:site_name" content="EduConnectRuben | Prompts NotebookLM">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="EduConnectRuben — Centro de Comando de Prompts">
+    <meta name="twitter:description" content="Generador de prompts optimizados para NotebookLM: Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionarios.">
+    <meta name="twitter:image" content="images/og-preview.png">
+
+    <!-- PWA -->
+    <link rel="manifest" href="instalar/manifest.json">
+    <meta name="theme-color" content="#0ea5e9">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Prompts NotebookLM">
+    <link rel="apple-touch-icon" href="instalar/icon-192.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="instalar/icon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="instalar/icon-512.png">
+
+    <!-- Fuentes y Estilos -->
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="apple-touch-icon" href="instalar/icon-192.png">
-    <!-- Link para instalar a pantalla -->
-    <link rel="manifest" href="instalar/manifest.json">
 </head>
 <body>
+    <!-- Botón Instalar PWA Flotante -->
+    <button type="button" id="pwa-install-btn" style="display:none;" class="btn-install-pwa" aria-label="Instalar aplicación">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Instalar App
+    </button>
+
     <div class="background-orbs">
         <div class="orb orb-1"></div>
         <div class="orb orb-2"></div>

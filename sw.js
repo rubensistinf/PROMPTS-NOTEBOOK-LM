@@ -1,4 +1,4 @@
-const CACHE_NAME = 'app-cache-v4';
+const CACHE_NAME = 'prompts-notebooklm-v5';
 const urlsToCache = [
   './',
   './index.html',
@@ -16,7 +16,7 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => {
-        console.log('[SW] Cache abierto:', CACHE_NAME);
+        console.log('[SW] Caché abierto:', CACHE_NAME);
         return cache.addAll(urlsToCache.map(url => new Request(url, { cache: 'reload' })));
       })
       .catch(err => console.error('[SW] Error al cachear:', err))
@@ -37,7 +37,7 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match(event.request))
+        .catch(() => caches.match(event.request).then(res => res || caches.match('./index.html')))
     );
     return;
   }
@@ -53,7 +53,7 @@ self.addEventListener('activate', (event) => {
       .then(cacheNames => Promise.all(
         cacheNames.map(cache => {
           if (cache !== CACHE_NAME) {
-            console.log('[SW] Eliminando cache viejo:', cache);
+            console.log('[SW] Eliminando caché viejo:', cache);
             return caches.delete(cache);
           }
         })

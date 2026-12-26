@@ -1,21 +1,33 @@
-PASOS PARA INSTALAR A LA PANTALLA
+PASOS PARA INSTALAR COMO APP (PWA) — EduConnectRuben
 
-copia y pega  los vinculos al archivo index de su proyecto.
+Esta app ya tiene la configuración PWA integrada y lista para GitHub Pages y Netlify.
+Si deseas reutilizar la carpeta "instalar/" en otro proyecto:
 
-PASO 1. el primer link y su comenntario pega en el encabezado, antes de la etiqueta de cierre </head> 
+PASO 1. Copia estas etiquetas dentro de <head> (antes de </head>):
 
-PASO 2. el segundo link y su comenntario pega al ultimo de todas las etiquetas que hay en body, antes de la etiqueta de cierre </body> 
-
-
-
-<!-- Link para instalar a pantalla -->
+<!-- PWA -->
 <link rel="manifest" href="instalar/manifest.json">
+<meta name="theme-color" content="#0ea5e9">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Prompts NotebookLM">
+<link rel="apple-touch-icon" href="instalar/icon-192.png">
+<link rel="icon" type="image/png" sizes="192x192" href="instalar/icon-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="instalar/icon-512.png">
 
+PASO 2. Agrega el botón flotante dentro de <body>:
 
+<!-- Botón Instalar PWA Flotante -->
+<button type="button" id="pwa-install-btn" style="display:none;" class="btn-install-pwa">
+    Instalar App
+</button>
 
-
-
-
+PASO 3. Copia el script al final de <body> (antes de </body>):
 
 <!-- script para instalar a pantalla -->
 <script src="instalar/pwa.js"></script>
+
+NOTA IMPORTANTE:
+El archivo sw.js se mantiene en la raíz del proyecto (./sw.js) para que el Service Worker
+pueda controlar toda la aplicación tanto en dominios raíz (Netlify) como en subrutas (GitHub Pages).

@@ -1,115 +1,77 @@
-// Configuración del botón de instalación
-const installButton = document.createElement('button');
-installButton.id = 'pwa-install-button';
-installButton.textContent = 'Instalar App';
-Object.assign(installButton.style, {
-  position: 'fixed',
-  bottom: '20px',
-  right: '20px',
-  padding: '10px 20px',
-  backgroundColor: '#3b82f6',
-  color: '#ffffff',
-  border: 'none',
-  borderRadius: '8px',
-  fontSize: '15px',
-  fontWeight: '600',
-  boxShadow: '0 6px 20px rgba(59, 130, 246, 0.4)',
-  cursor: 'pointer',
-  display: 'none',
-  zIndex: '1000'
-});
-document.body.appendChild(installButton);
+/**
+ * PWA Install Handler - EduConnectRuben (Prompts NotebookLM)
+ * Basado en la arquitectura de instalar/ de PROMPTS-EDUCATIVOS,
+ * adaptado con rutas relativas para funcionar en GitHub Pages y Netlify.
+ */
+let deferredPrompt = null;
+const installBtn = document.getElementById('pwa-install-btn');
 
-// Manejo del evento de instalación
-let deferredPrompt;
-
-window.addEventListener('beforeinstallprompt', (e) => {
-  console.log('[PWA] Evento beforeinstallprompt recibido');
-  
-  // 1. Prevenir el banner automático
-  e.preventDefault();
-  
-  // 2. Guardar el evento para usarlo luego
-  deferredPrompt = e;
-  
-  // 3. Mostrar NUESTRO botón de instalación
-  installButton.style.display = 'block';
-  
-  // 4. Opcional: Ocultar después de 30 segundos
-  setTimeout(() => {
-    if (installButton.style.display === 'block') {
-      installButton.style.display = 'none';
-    }
-  }, 30000);
-});
-
-// Manejo del clic en nuestro botón
-installButton.addEventListener('click', async () => {
-  if (!deferredPrompt) return;
-  
-  console.log('[PWA] Mostrando diálogo de instalación');
-  
-  try {
-    // Mostrar el prompt de instalación
-    deferredPrompt.prompt();
-    
-    // Esperar a que el usuario decida
-    const { outcome } = await deferredPrompt.userChoice;
-    
-    console.log(`[PWA] Usuario ${outcome === 'accepted' ? 'aceptó' : 'rechazó'} la instalación`);
-    
-    if (outcome === 'accepted') {
-      installButton.textContent = '✓ ¡Instalada!';
-      setTimeout(() => {
-        installButton.style.display = 'none';
-      }, 2000);
-    }
-  } catch (error) {
-    console.error('[PWA] Error al mostrar el prompt:', error);
-  } finally {
-    deferredPrompt = null;
-    installButton.style.display = 'none';
-  }
-});
-
-// Registro del Service Worker
-if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js')
-      .then(registration => {
-        console.log('[PWA] Service Worker registrado con éxito:', registration.scope);
-      })
-      .catch(error => {
-        console.error('[PWA] Error al registrar Service Worker:', error);
-      });
-  });
+if (installBtn) {
+    installBtn.addEventListener('click', async () => {
+        if (!deferredPrompt) return;
+        installBtn.style.display = 'none';
+        try {
+            deferredPrompt.prompt();
+            const { outcome } = await deferredPrompt.userChoice;
+            console.log('[PWA] Instalación:', outcome);
+        } catch (err) {
+            console.error('[PWA] Error al mostrar el prompt de instalación:', err);
+        } finally {
+            deferredPrompt = null;
+        }
+    });
 }
 
-// Detección de iOS (para mostrar instrucciones especiales si aún no está instalada)
+window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    if (installBtn) {
+        installBtn.style.display = 'flex';
+    }
+});
+
+window.addEventListener('appinstalled', () => {
+    if (installBtn) installBtn.style.display = 'none';
+    deferredPrompt = null;
+    console.log('[PWA] App instalada correctamente');
+});
+
+// Registrar Service Worker en la raíz (./sw.js) para cubrir todo el alcance de la app
+// incluso en subrutas de GitHub Pages (donde /instalar/sw.js limitaría el scope a /instalar/).
+if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js', { scope: './' })
+            .then(reg => console.log('[SW] Registrado:', reg.scope))
+            .catch(err => console.error('[SW] Error:', err));
+    });
+}
+
+// Aviso de instalación para iOS (Safari no dispara beforeinstallprompt)
 const isIos = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
-  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isStandalone = window.matchMedia('(display-mode: standalone)').matches ||
+    window.navigator.standalone === true;
 
 if (isIos && !isStandalone) {
-  const iosBanner = document.createElement('div');
-  iosBanner.innerHTML = `
-    <div style="
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      padding: 12px 16px;
-      background: #1e293b;
-      color: #f8fafc;
-      font-family: 'Inter', sans-serif;
-      font-size: 14px;
-      text-align: center;
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
-      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
-      z-index: 999;
-    ">
-      <p style="margin: 0; color: #f8fafc;">📱 Para instalar: Toca <strong style="color: #38bdf8;">Compartir</strong> → <strong style="color: #38bdf8;">Añadir a Inicio</strong></p>
-    </div>
-  `;
-  document.body.appendChild(iosBanner);
+    const iosBanner = document.createElement('div');
+    iosBanner.innerHTML = `
+        <div style="
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 12px 16px;
+            background: #1e293b;
+            color: #f8fafc;
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
+            z-index: 999;
+        ">
+            <p style="margin: 0; color: #f8fafc;">📱 Para instalar: Toca <strong style="color: #38bdf8;">Compartir</strong> → <strong style="color: #38bdf8;">Añadir a Inicio</strong></p>
+        </div>
+    `;
+    document.body.appendChild(iosBanner);
 }

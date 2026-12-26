@@ -1,11 +1,15 @@
 {
   "name": "Generador de Prompts - EduConnect",
-  "short_name": "Prompts Notebook LM",
+  "short_name": "Prompts NotebookLM",
+  "description": "Centro de Comando de Prompts IA para NotebookLM de EduConnectRuben: Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionario.",
   "start_url": "../index.html",
   "scope": "../",
   "display": "standalone",
+  "orientation": "portrait-primary",
   "background_color": "#0f172a",
-  "theme_color": "#0f172a",
+  "theme_color": "#0ea5e9",
+  "categories": ["education", "productivity", "utilities"],
+  "lang": "es",
   "icons": [
     {
       "src": "icon-192.png",
@@ -24,6 +28,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
