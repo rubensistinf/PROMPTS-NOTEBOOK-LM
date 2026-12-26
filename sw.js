@@ -1,4 +1,4 @@
-const CACHE_NAME = 'prompts-notebooklm-v5';
+const CACHE_NAME = 'prompts-notebooklm-v6';
 const urlsToCache = [
   './',
   './index.html',
