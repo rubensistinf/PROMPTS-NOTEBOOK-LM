@@ -2,6 +2,7 @@
   "name": "Generador de Prompts - EduConnect",
   "short_name": "Prompts NotebookLM",
   "description": "Centro de Comando de Prompts IA para NotebookLM de EduConnectRuben: Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionario.",
+  "id": "../",
   "start_url": "../index.html",
   "scope": "../",
   "display": "standalone",
