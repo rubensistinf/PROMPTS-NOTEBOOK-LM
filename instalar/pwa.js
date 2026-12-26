@@ -4,14 +4,16 @@ installButton.id = 'pwa-install-button';
 installButton.textContent = 'Instalar App';
 Object.assign(installButton.style, {
   position: 'fixed',
-  bottom: '20px', // <--- ¡PARA EL BOTON DE INSTALAR ESTE ARRIBA!
+  bottom: '20px',
   right: '20px',
   padding: '10px 20px',
-  backgroundColor: '#3367D6',
-  color: 'white',
+  backgroundColor: '#3b82f6',
+  color: '#ffffff',
   border: 'none',
-  borderRadius: '5px',
-  fontSize: '16px',
+  borderRadius: '8px',
+  fontSize: '15px',
+  fontWeight: '600',
+  boxShadow: '0 6px 20px rgba(59, 130, 246, 0.4)',
   cursor: 'pointer',
   display: 'none',
   zIndex: '1000'
@@ -70,7 +72,7 @@ installButton.addEventListener('click', async () => {
   }
 });
 
-// Registro del Service Worker (sin cambios)
+// Registro del Service Worker
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js')
@@ -83,9 +85,12 @@ if ('serviceWorker' in navigator) {
   });
 }
 
-// Detección de iOS (para mostrar instrucciones especiales)
-if (/iPad|iPhone|iPod/.test(navigator.userAgent) || 
-    (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+// Detección de iOS (para mostrar instrucciones especiales si aún no está instalada)
+const isIos = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+
+if (isIos && !isStandalone) {
   const iosBanner = document.createElement('div');
   iosBanner.innerHTML = `
     <div style="
@@ -93,13 +98,17 @@ if (/iPad|iPhone|iPod/.test(navigator.userAgent) ||
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 12px;
-      background: #f8f9fa;
+      padding: 12px 16px;
+      background: #1e293b;
+      color: #f8fafc;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
       text-align: center;
-      border-top: 1px solid #ddd;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
       z-index: 999;
     ">
-      <p style="margin: 0;">📱 Para instalar: Toca <strong>Compartir</strong> → <strong>Añadir a Inicio</strong></p>
+      <p style="margin: 0; color: #f8fafc;">📱 Para instalar: Toca <strong style="color: #38bdf8;">Compartir</strong> → <strong style="color: #38bdf8;">Añadir a Inicio</strong></p>
     </div>
   `;
   document.body.appendChild(iosBanner);

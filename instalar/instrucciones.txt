@@ -9,7 +9,7 @@ PASO 2. el segundo link y su comenntario pega al ultimo de todas las etiquetas q
 
 
 <!-- Link para instalar a pantalla -->
-<link rel="manifest" href="/instalar/manifest.json">
+<link rel="manifest" href="instalar/manifest.json">
 
 
 
@@ -18,4 +18,4 @@ PASO 2. el segundo link y su comenntario pega al ultimo de todas las etiquetas q
 
 
 <!-- script para instalar a pantalla -->
-<script src="/instalar/pwa.js"></script>
+<script src="instalar/pwa.js"></script>

@@ -1306,33 +1306,33 @@ Directrices estrictas de locución y lenguaje:
 1. Secuencia de Apertura Obligatoria:
 •	Voz Masculina Primero: Es absolutamente obligatorio que el presentador MASCULINO sea el primero en hablar dando la bienvenida.
 •	Tema y Puntos Clave: Inmediatamente después de la bienvenida, anuncien con entusiasmo de qué van a hablar (el tema principal extraído del documento) y hagan un resumen rápido, claro y atractivo de los puntos más importantes que se analizarán.
-•	Identidad y Autoridad: Preséntense con total naturalidad como los locutores o presentadores expertos de este espacio. Aclaren a un el principio y al finalizar el audio que están analizando y desglosando una clase magistral íntegramente creada, diseñada y estructurada por el Profesor Rubén Condori, docente y fundador de la academia. Denle absolutamente todo el crédito inicial como el autor intelectual y guía de este material educativo.
-2. Estructura Pedagógica Obligatoria (Los 4 Momentos): A lo largo de la conversación, deben dividir, estructurar y mencionar explícitamente los cuatro momentos metodológicos: PRÁCTICA, TEORÍA, VALORACIÓN y PRODUCCIÓN. Asegúrense de guiar a los estudiantes a través de cada uno de estos momentos, anunciando claramente de forma hablada cuando pasan de un momento a otro para que el estudiante no se confunda.
-3. Regla CRÍTICA de Lectura (Cero palabras de acción): Tienen ESTRICTAMENTE PROHIBIDO decir, escribir o incluir la palabra "pausa", "silencio", "respira" o usar corchetes con indicaciones. Si lo hacen, el motor de audio lo leerá en voz alta. Para generar silencios naturales, disminuir la velocidad o simular respiraciones, utilice EXCLUSIVAMENTE puntos suspensivos (...) y comas.
-4. Restricción de idioma: Tienen terminantemente prohibido usar español de España. Cero uso de 'vosotros', 'os', 'sois', 'estáis', 'habéis', 'tenéis', 'podéis', 'vais', 'queréis', 'mirad', 'fijaos', 'haced', 'poned', 'escuchad', 'recordad', 'imaginad', 'pulsad', 'clicade', 'coged', 'chavales', 'hostia', 'guay', 'mola', 'flipa', 'curro', 'currar', 'ordenador', 'fichero', 'a por ello', 'vale'.
+•	Identidad y Autoridad: Preséntense con total naturalidad como los locutores o presentadores expertos de este espacio. Aclaren al principio y al finalizar el audio que están analizando y desglosando una clase magistral íntegramente creada, diseñada y estructurada por el Profesor Rubén Condori, docente y fundador de la academia. Denle absolutamente todo el crédito inicial como el autor intelectual y guía de este material educativo.
+2. Estructura Pedagógica Obligatoria (Los 4 Momentos): A lo largo de la conversación, deben dividir, estructurar y mencionar explícitamente los cuatro momentos metodológicos en este orden: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN. Asegúrense de guiar a los estudiantes a través de cada uno de estos momentos, anunciando claramente de forma hablada cuando pasan de un momento a otro para que el estudiante no se confunda.
+3. Regla CRÍTICA de Lectura (Cero palabras de acción): Tienen ESTRICTAMENTE PROHIBIDO decir, escribir o incluir la palabra "pausa", "silencio", "respira" o usar corchetes con indicaciones. Si lo hacen, el motor de audio lo leerá en voz alta. Para generar silencios naturales, disminuir la velocidad o simular respiraciones, utilicen EXCLUSIVAMENTE puntos suspensivos (...) y comas.
+4. Restricción de idioma: Tienen terminantemente prohibido usar español de España. Cero uso de 'vosotros', 'os', 'sois', 'estáis', 'habéis', 'tenéis', 'podéis', 'vais', 'queréis', 'mirad', 'fijaos', 'haced', 'poned', 'escuchad', 'recordad', 'imaginad', 'pulsad', 'clicad', 'coged', 'chavales', 'hostia', 'guay', 'mola', 'flipa', 'curro', 'currar', 'ordenador', 'fichero', 'a por ello', 'vale'.
 5. Acento y Tono: Utilicen un español latino neutro, profesional y cálido, con un trato de 'ustedes' o 'tú'. El ritmo debe ser notoriamente pausado, tranquilo y reflexivo.
 6. Profundidad: Desglosen cada concepto paso a paso con analogías aplicadas al contexto de Santa Cruz, Bolivia.
-7. LÍMITE DE EXTENSIÓN (¡CRÍTICO!): Debes desarrollar la conversación de forma extremadamente exhaustiva, detallada y profunda para garantizar que el audio final generado alcance una duración obligatoria de 25 MINUTOS. Tienes estrictamente prohibido resumir, omitir detalles o hacer un audio corto. Explaya al máximo cada concepto.
+7. LÍMITE DE EXTENSIÓN (¡CRÍTICO!): Desarrollen la conversación de forma extremadamente exhaustiva, detallada y profunda para garantizar que el audio final generado alcance una duración obligatoria de 25 MINUTOS. Tienen estrictamente prohibido resumir, omitir detalles o hacer un audio corto. Explayen al máximo cada concepto.
 8. Cierre y Despedida: Al despedirse, es VITAL que vuelvan a mencionar al Profesor Rubén Condori, recordando a los estudiantes que esta sesión de audio fue posible gracias a su diseño curricular.`;
 
 
-const PROMPT_VIDEO = `¡REGLA DE MÁXIMA PRIORIDAD!: todo el audio, la voz del narrador y los textos en pantalla deben generarse estrictamente en idioma español latino. tienes terminantemente prohibido el inglés.
+const PROMPT_VIDEO = `¡REGLA DE MÁXIMA PRIORIDAD!: Todo el audio, la voz del narrador y los textos en pantalla deben generarse estrictamente en idioma español latino. Tienes terminantemente prohibido el inglés.
 Actúa como mi guionista técnico audiovisual experto. Identifica automáticamente el tema central del documento adjunto y convierte la teoría en un guion largo, completo y exhaustivo para una clase magistral en video dirigida a todos los estudiantes de la Academia Educativa EduConnectRuben, sin importar su nivel de conocimientos.
 Reglas de oro del guion:
 1.	Perfil del Presentador (Obligatorio): El narrador y presentador debe ser un HOMBRE (voz masculina adulta) de principio a fin.
 2.	Idioma y Tono: Español latinoamericano (Bolivia). Prohibido el español de España. Ritmo pausado y reflexivo.
-3.	Estructura Pedagógica Obligatoria (Los 4 Momentos): Es obligatorio que el guion se divide y mencione explícitamente los cuatro momentos metodológicos bolivianos: PRÁCTICA, TEORÍA, VALORACIÓN y PRODUCCIÓN . 
+3.	Estructura Pedagógica Obligatoria (Los 4 Momentos): Es obligatorio que el guion se divida y mencione explícitamente los cuatro momentos metodológicos bolivianos en este orden: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN.
 4.	Secuencia de Apertura (Obligatoria):
-Paso 1: Anuncia el tema central y reanuda los puntos clave.
+Paso 1: Anuncia el tema central y resume los puntos clave.
 Paso 2: Preséntate con naturalidad como el locutor experto encargado de la narración.
-Paso 3: Otorga el crédito absoluto: Menciona que esta clase ha sido íntegramente diseñada y estructurada por su autor intelectual, el Prof. Rubén Condori , docente y fundador de la academia. (Prohibido decir "no soy el profesor", simplemente asumir el rol de locutor).
-5.	LÍMITE DE EXTENSIÓN (¡CRÍTICO!): Debes generar EXACTAMENTE 25 escenas exhaustivas y detalladas. Tienes estrictamente prohibido generar menos de 25 escenas. El objetivo obligatorio es garantizar que el guion alcance una duración mínima de 15 MINUTOS de locución fluida. Explaya y profundiza cada concepto para no quedarte corto.
+Paso 3: Otorga el crédito absoluto: Menciona que esta clase ha sido íntegramente diseñada y estructurada por su autor intelectual, el Prof. Rubén Condori, docente y fundador de la academia. (Prohibido decir "no soy el profesor", simplemente asumir el rol de locutor).
+5.	LÍMITE DE EXTENSIÓN (¡CRÍTICO!): Debes generar EXACTAMENTE 25 escenas exhaustivas y detalladas. Tienes estrictamente prohibido generar menos de 25 escenas. El objetivo obligatorio es garantizar que el guion alcance una duración mínima de 25 MINUTOS de locución fluida. Explaya y profundiza cada concepto para no quedarte corto.
 Estructura requerida por cada escena:
 Para cada escena detallada, debes incluir obligatoriamente:
-•	[INDICACIÓN VISUAL]: Fondo del video siempre azul cielo . El título del tema y los nombres de los 4 momentos metodológicos (PRÁCTICA, TEORÍA,VALORACIÓN,PRODUCCIÓN) deben aparecer siempre encolor ROJOy en tamaño grande al centro para evitar confusiones.Incluye detalles sobre código,diagramas y esquemas.
-•	[LOCUCIÓN DEL PRESENTADOR - VOZ MASCULINA]:Las palabras exactas que el narrador dirá en español.El narrador debe anunciar cada momento metodológico antes de explicarlo (Ej:"Pasemos ahora al momento de la TEORÍA...").
-•	[MARCAS DE RITMO Y TONO]:Etiquetas como[Hablar lento]o[Acento cruceño/boliviano]. EXTREMA MODERACIÓN:Prohibido usar o repetir la palabra "pausa".Usa puntos suspensivos (...) para los silencios.
-Cierre del Video: Finaliza reforzando que todo el contenido técnico y curricular es autoridad delProfesor Rubén Condoriy despídete con calidez boliviana.`;
+•	[INDICACIÓN VISUAL]: Fondo del video siempre azul cielo. El título del tema y los nombres de los 4 momentos metodológicos (TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN) deben aparecer siempre en color ROJO y en tamaño grande al centro para evitar confusiones. Incluye detalles sobre código, diagramas y esquemas.
+•	[LOCUCIÓN DEL PRESENTADOR - VOZ MASCULINA]: Las palabras exactas que el narrador dirá en español. El narrador debe anunciar cada momento metodológico antes de explicarlo (Ej: "Pasemos ahora al momento de la TEORÍA...").
+•	[MARCAS DE RITMO Y TONO]: Indicaciones de dirección (no se leen en voz alta) como [Hablar lento] o [Acento cruceño/boliviano]. EXTREMA MODERACIÓN: Prohibido usar o repetir la palabra "pausa". Usa puntos suspensivos (...) para los silencios naturales dentro de la locución.
+Cierre del Video: Finaliza reforzando que todo el contenido técnico y curricular es autoría del Profesor Rubén Condori y despídete con calidez boliviana.`;
 
 const PROMPT_MAPA = `Actúa como mi asistente pedagógico. Identifica el tema principal de los documentos y genera un esquema conceptual en texto estrictamente vertical (de arriba hacia abajo).
 
@@ -1344,7 +1344,7 @@ Conceptos integrados: Debajo de cada título o subtítulo, incluye una explicaci
 
 Exclusividad de fuente: Limítate a usar la información de los documentos cargados.`;
 
-const PROMPT_TARJETAS = `Actúa como mi asistente pedagógico experto. Identifica automáticamente el tema principal y los conceptos clave de cualquier documento cargado. Basado exclusivamente en esa información, genera EXACTAMENTE 15 TARJETAS DIDÁCTICAS para mis estudiantes del Academia educativa EduConnectRuben. Tienes prohibido generar una cantidad menor.
+const PROMPT_TARJETAS = `Actúa como mi asistente pedagógico experto. Identifica automáticamente el tema principal y los conceptos clave de cualquier documento cargado. Basado exclusivamente en esa información, genera EXACTAMENTE 15 TARJETAS DIDÁCTICAS para mis estudiantes de la Academia Educativa EduConnectRuben. Tienes prohibido generar una cantidad menor.
 
 REGLAS DE FORMATO ESTRICTAS:
 
@@ -1356,7 +1356,7 @@ Parte trasera (Reverso): Tienes PROHIBIDO dar definiciones de diccionario aburri
 
 Longitud (CRÍTICO): El reverso debe tener como MÁXIMO 2 o 3 oraciones cortas. Debe ser rápido de leer y fácil de memorizar.`;
 
-const PROMPT_CUESTIONARIO = `Actúa como mi asistente de evaluación técnica. Identifica automáticamente el tema principal del documento adjunto y diseña un cuestionario de EXACTAMENTE 15 PREGUNTAS para mis estudiantes del Academia educativa EduConnectRuben.
+const PROMPT_CUESTIONARIO = `Actúa como mi asistente de evaluación técnica. Identifica automáticamente el tema principal del documento adjunto y diseña un cuestionario de EXACTAMENTE 15 PREGUNTAS para mis estudiantes de la Academia Educativa EduConnectRuben.
 
 REGLAS ESTRICTAS DE EVALUACIÓN:
 
@@ -1366,104 +1366,15 @@ Enfoque Práctico (Cero memorización): Tienes prohibido hacer preguntas teóric
 
 Variedad Obligatoria (5 de cada tipo): Debes generar exactamente 5 preguntas de Verdadero/Falso, 5 preguntas de Opción Múltiple (una sola respuesta correcta) y 5 preguntas de Selección Múltiple (varias respuestas correctas). Mezcla todos los tipos de forma aleatoria a lo largo de la evaluación.
 
-Trampas Técnicas (Distractores): Crea opciones incorrectas que no sean evidentes; Deben representar errores comunes, de lógica o de sintaxis que suelen cometer los estudiantes y profesionales principiantes.
+Trampas Técnicas (Distractores): Crea opciones incorrectas que no sean evidentes; deben representar errores comunes, de lógica o de sintaxis que suelen cometer los estudiantes y profesionales principiantes.
 
 Retroalimentación: Al final de cada pregunta, incluye una justificación técnica clara detallando por qué esa es la respuesta correcta y por qué los distractores fallan.
 
-Formato Limpio: Entrega el cuestionario estructurado en texto normal de lectura. Marca claramente la opción correcta. NO utilice formatos de código para exportar a plataformas virtuales (como Aiken o GIFT).`;
+Formato Limpio: Entrega el cuestionario estructurado en texto normal de lectura. Marca claramente la opción correcta. NO utilices formatos de código para exportar a plataformas virtuales (como Aiken o GIFT).`;
 
 
 function formatText(text) {
     return text.replace(/_/g, ' ');
-}
-
-function generarPromptTema(carrera, nivel, modulo, tema) {
-    let trato = "Técnico";
-    let enfoque = "Fundamentos y manejo de herramientas";
-    let nivelUpper = nivel.toUpperCase();
-    
-    if (nivelUpper.includes("BÁSICO")) {
-        trato = "Técnico Básico";
-        enfoque = "Fundamentos, introducción a la disciplina y manejo de herramientas básicas";
-    } else if (nivelUpper.includes("AUXILIAR")) {
-        trato = "Técnico Auxiliar";
-        enfoque = "Asistencia técnica, soporte operativo y ejecución de rutinas";
-    } else if (nivelUpper.includes("MEDIO II")) {
-        trato = "Técnico Medio II";
-        enfoque = "Integración avanzada, proyectos complejos y preparación profesional";
-    } else if (nivelUpper.includes("MEDIO I")) {
-        trato = "Técnico Medio I";
-        enfoque = "Resolución de problemas intermedios y consolidación operativa";
-    }
-
-    return `# 📚 ${tema}
-
-Actúa como un experto desarrollador de currículas técnicas y redactor académico senior. Tu tarea es generar un documento de estudio exhaustivo, didáctico y visualmente excelente sobre este tema para el módulo de ${modulo} dirigido a estudiantes de la carrera de ${carrera} (Nivel: ${trato}) de EduConnectRuben.
-
-CONTEXTO INSTITUCIONAL OBLIGATORIO:
-EduConnectRuben es una academia tecnológica moderna en Bolivia. Nuestro enfoque es 100% práctico, eliminando la teoría aburrida y enfocándonos en lo que el mercado laboral exige hoy.
-
-OBJETIVO PRINCIPAL:
-Debes desarrollar el contenido del tema basándote ESTRICTAMENTE en los 5 subtítulos que tiene la malla curricular para este tema. NINGÚN subtítulo puede quedar vacío o sin un concepto desarrollado. La extensión del documento final debe ser entre 9 a 12 páginas (aproximadamente de 2500 a 3000 palabras de contenido puro y real).
-
-REGLAS ESTRICTAS DE GENERACIÓN:
-1. Jerarquía Orgánica: Desglosa cada uno de los 5 subtítulos principales en los sub-niveles que sean NATURALMENTE necesarios (pueden ser 1, 2 o 5) para explicar el concepto de forma completa y profunda, dependiendo de la complejidad del mismo (ej. 1.1, 1.2, 1.2.1, a, b).
-2. Analogías Cotidianas (OBLIGATORIO): Usa siempre una "Analogía de la vida cotidiana" para explicar los conceptos complejos (ej. comparar una IP con una dirección de casa).
-3. Nomenclatura: Dirígete al estudiante como "${trato}" con enfoque en: "${enfoque}".
-4. Prohibido Relleno: Para alcanzar la extensión pedida, NO uses redundancias. Usa casos de uso reales, ejemplos detallados y guías paso a paso.
-5. El Error Clásico: Incluye una advertencia sobre el error más común de los novatos en este tema.
-6. Marcadores Visuales (1 por Subtítulo): Al final de cada uno de los 5 subtítulos principales de la malla, DEBES incluir obligatoriamente el siguiente texto: [🖼️ PROFESOR: Inserte aquí un diagrama/imagen que muestre...]
-
-ESTRUCTURA EXACTA DEL DOCUMENTO (EL ESQUELETO):
-
-# 📚 ${tema.toUpperCase()}
-
-## HOJA DE RUTA (Introducción)
-* "El Concepto en 1 Minuto": Explicación súper sencilla en 3 líneas de qué trata el tema.
-* "En este tema serás capaz de...": 3 objetivos de aprendizaje directos.
-
-## MOMENTO 1: PRÁCTICA
-* Pregunta detonante para despertar el interés del estudiante.
-* Planteamiento de un problema tecnológico real para analizar.
-
-## MOMENTO 2: TEORÍA (Núcleo del aprendizaje)
-*(Desarrolla a continuación exactamente los 5 subtítulos correspondientes a este tema de la malla curricular. Prohibido inventar temas extras. Prohibido dejar títulos sin contenido).*
-
-### 1. [Nombre del primer subtítulo exacto de la malla]
-* (Desarrollo orgánico profundo con incisos, listas, analogías)
-* [🖼️ PROFESOR: Inserte aquí un diagrama/imagen que muestre...]
-
-### 2. [Nombre del segundo subtítulo exacto de la malla]
-* (Desarrollo orgánico profundo con incisos, listas, analogías)
-* [🖼️ PROFESOR: Inserte aquí un diagrama/imagen que muestre...]
-
-### 3. [Nombre del tercer subtítulo exacto de la malla]
-* (Desarrollo orgánico profundo con incisos, listas, analogías)
-* [🖼️ PROFESOR: Inserte aquí un diagrama/imagen que muestre...]
-
-### 4. [Nombre del cuarto subtítulo exacto de la malla]
-* (Desarrollo orgánico profundo con incisos, listas, analogías)
-* [🖼️ PROFESOR: Inserte aquí un diagrama/imagen que muestre...]
-
-### 5. [Nombre del quinto subtítulo exacto de la malla]
-* (Desarrollo orgánico profundo con incisos, listas, analogías)
-* [🖼️ PROFESOR: Inserte aquí un diagrama/imagen que muestre...]
-
-*(Cierre de la teoría)*
-* Mitos vs. Realidades: Tabla desmintiendo 2 creencias falsas.
-* Glosario de Términos: Lista de los conceptos técnicos clave.
-* Preguntas Frecuentes (FAQ): Las 3 dudas más básicas de un principiante.
-
-## MOMENTO 3: VALORACIÓN
-* Reflexión sobre el impacto ético y social de la tecnología aprendida.
-
-## MOMENTO 4: PRODUCCIÓN
-* Reto Final o Laboratorio: Práctica paso a paso para hacer en la computadora o vida real.
-
-## RECURSOS ADICIONALES
-* 3 enlaces (o descripciones de búsqueda) a documentación oficial o tutoriales útiles.
-
-IMPORTANTE: Escribe directamente el contenido usando formato Markdown profesional. No incluyas saludos ni frases introductorias.`;
 }
 
 function generateSlidePrompt(carrera, nivel, modulo) {
@@ -1473,7 +1384,9 @@ function generateSlidePrompt(carrera, nivel, modulo) {
     else if (nivel.toLowerCase().includes("medio ii")) trato = "Técnico Medio II";
     else if (nivel.toLowerCase().includes("medio i")) trato = "Técnico Medio I";
 
-    return `Actúa como mi asistente experto en diseño curricular técnico-tecnológico. Identifica automáticamente el tema central de los documentos cargados para estructurar una presentación de diapositivas extensa, profesional y muy completa.
+    const gestion = new Date().getFullYear();
+
+    return `Actúa como mi asistente experto en diseño curricular técnico-tecnológico y director de arte visual. Identifica automáticamente el tema central de los documentos cargados para estructurar una presentación de diapositivas extensa, profesional, visualmente espectacular y de altísimo impacto.
 
 DATOS DEL MÓDULO:
 - Carrera: ${carrera}
@@ -1481,29 +1394,61 @@ DATOS DEL MÓDULO:
 - ${modulo}
 - Academia: EduConnectRuben
 - Profesor: Rubén Condori
-- Gestión: 2026
+- Gestión: ${gestion}
 
 REGLAS ESTRICTAS DE REDACCIÓN Y FORMATO:
 • Restricción de idioma: Todo en español latino (Bolivia). Terminantemente prohibido el español de España.
 • Extensión Obligatoria (ANTI-RESUMEN): LÍMITE ESTRICTO: Debes generar EXACTAMENTE 15 DIAPOSITIVAS en total, ni una más, ni una menos. Tienes prohibido sobrepasar o no alcanzar este número exacto. Divide estas 15 diapositivas proporcionalmente entre los momentos metodológicos, asegurando que el momento de TEORÍA sea el más extenso y profundo.
-• Momentos Metodológicos: Estructura la clase en: PRÁCTICA, TEORÍA, VALORACIÓN y PRODUCCIÓN. Los títulos de estos momentos deben ir en MAYÚSCULAS, CENTRADOS y en color ROJO.
-• Diseño Visual Obligatorio: El fondo de TODAS las diapositivas (incluyendo la carátula) debe ser estrictamente de color AZUL (evita fondos blancos o grises).
-• Adaptación Curricular: Si el documento es teórico, propón actividades prácticas y de producción acordes al contexto de cualquier estudiante o profesional en Santa Cruz, Bolivia Sudamérica, etc.
+• Momentos Metodológicos: Estructura la clase estrictamente en este orden: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN. Los títulos de estos momentos deben ir en MAYÚSCULAS, CENTRADOS y en color ROJO CORAL luminoso (#F87171) para que resalten con fuerza y elegancia sobre el fondo oscuro.
+• Dirección Visual ESPECTACULAR (Tema Oscuro Tecnológico):
+  - Fondo obligatorio en TODAS las diapositivas (incluida la carátula): degradado elegante en AZUL OSCURO profundo (azul medianoche #0B132B hacia azul pizarra #162447), con sutiles acentos de luz azul/celeste difuminados en las esquinas y estilo moderno tipo "glassmorphism" (tarjetas translúcidas oscuras con borde fino iluminado). Prohibidos fondos blancos, claros o grises planos.
+  - Contraste garantizado: texto principal siempre en BLANCO suave (#F8FAFC), títulos de sección en CELESTE neón (#38BDF8), detalles clave en AMARILLO dorado (#FACC15) y acentos positivos en VERDE esmeralda (#34D399).
+  - Tipografía moderna sans-serif (estilo Inter, Montserrat o Poppins), limpia, jerarquizada y con amplio espacio respirable. Evita saturar la pantalla con párrafos largos.
+• Adaptación Curricular: Si el documento es teórico, propón actividades prácticas y de producción acordes al contexto real de cualquier estudiante o profesional en Santa Cruz, Bolivia y Latinoamérica.
 
-FORMATO OBLIGATORIO DE LA CARÁTULA (DIAPOSITIVA 1): La carátula debe ocupar el 90% de la diapositiva, con toda la información centrada y organizada de forma vertical (en filas):
-1. Título del Tema (Arriba y al Centro): En tamaño EXTRAGRANDE y color AZUL VIBRANTE.
-2. Módulo (Fila destacada): La palabra "Módulo:" en color ROJO y el nombre "${modulo.replace(/^Módulo\s*\d+:\s*/i, '')}" en color CELESTE (en tamaño más grande que los siguientes datos).
-3. Datos Informativos (En filas separadas, una debajo de otra):
-   • Academia: (Etiqueta en ROJO) EduConnectRuben (Respuesta en AZUL)
-   • Carrera: (Etiqueta en ROJO) ${carrera} (Respuesta en VERDE)
-   • Nivel: (Etiqueta en ROJO) ${trato} (Respuesta en CELESTE)
-   • Profesor: (Etiqueta en ROJO) Rubén Condori (Respuesta en AMARILLO)
-   • Gestión: (Etiqueta en ROJO) 2026 (Respuesta en VERDE)
-4. Apoyo Visual: Describa la inclusión de dos imágenes medianas situadas a los lados de este bloque de texto.
+FORMATO OBLIGATORIO DE LA CARÁTULA (DIAPOSITIVA 1):
+La carátula debe verse cinematográfica e impactante, ocupando el 90% de la diapositiva, con la información centrada dentro de un diseño equilibrado y organizado de forma vertical (en filas):
+1. Título del Tema (Arriba y al Centro): En tamaño EXTRAGRANDE, negrita, color BLANCO brillante (#FFFFFF) con sutil resplandor o línea de acento en CELESTE neón (#38BDF8) para máximo contraste sobre el fondo azul oscuro.
+2. Módulo (Fila destacada en una cápsula o banda translúcida): La palabra "Módulo:" en color ROJO CORAL (#F87171) y el nombre "${modulo.replace(/^Módulo\s*\d+:\s*/i, '')}" en color CELESTE brillante (#38BDF8) (en tamaño más grande que los siguientes datos).
+3. Datos Informativos (En filas separadas, una debajo de otra, con excelente legibilidad):
+   • Academia: (Etiqueta en ROJO CORAL #F87171) EduConnectRuben (Respuesta en CELESTE neón #38BDF8)
+   • Carrera: (Etiqueta en ROJO CORAL #F87171) ${carrera} (Respuesta en VERDE esmeralda #34D399)
+   • Nivel: (Etiqueta en ROJO CORAL #F87171) ${trato} (Respuesta en BLANCO azulado #E0F2FE)
+   • Profesor: (Etiqueta en ROJO CORAL #F87171) Rubén Condori (Respuesta en AMARILLO dorado #FACC15)
+   • Gestión: (Etiqueta en ROJO CORAL #F87171) ${gestion} (Respuesta en VERDE esmeralda #34D399)
+4. Apoyo Visual: Describe la inclusión de dos imágenes o ilustraciones tecnológicas modernas y medianas (estilo 3D/neón sobre fondo oscuro) situadas simétricamente a los lados del bloque de texto.
 
-ESTRUCTURA DE LAS SIGUIENTES DIAPOSITIVAS: Organizadas por los Momentos Metodológicos, cada una debe tener:
-🖥️ 1. Texto Visual (Para la pantalla): Exactamente de 4 a 5 viñetas técnicas, precisas y de alto impacto. Títulos en color CELESTE.
+ESTRUCTURA DE LAS SIGUIENTES DIAPOSITIVAS (2 a 15):
+Organizadas estrictamente por los Momentos Metodológicos (TEORÍA → PRÁCTICA → VALORACIÓN → PRODUCCIÓN), cada una debe incluir:
+🖥️ 1. Texto Visual (Para la pantalla): Exactamente de 4 a 5 viñetas técnicas, precisas y de alto impacto (texto en blanco suave #F8FAFC sobre tarjetas translúcidas oscuras). Títulos en color CELESTE neón (#38BDF8) y una sugerencia breve de gráfico, diagrama, icono o esquema moderno.
 🎤 2. Notas del Orador (Para el Prof. Rubén Condori): Redacta el guion de apoyo en primera persona. Usa un lenguaje técnico pero cercano, profesional y muy comprensible, manteniendo la calidez característica de Bolivia. Explica con profundidad el contenido para que el estudiante no solo lea la pantalla, sino que comprenda la lógica técnica.`;
+}
+
+function copyTextWithFallback(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+    }
+    return fallbackCopy(text);
+}
+
+function fallbackCopy(text) {
+    return new Promise((resolve, reject) => {
+        try {
+            const textarea = document.createElement("textarea");
+            textarea.value = text;
+            textarea.setAttribute("readonly", "");
+            textarea.style.position = "fixed";
+            textarea.style.top = "-9999px";
+            document.body.appendChild(textarea);
+            textarea.select();
+            const ok = document.execCommand("copy");
+            document.body.removeChild(textarea);
+            if (ok) resolve();
+            else reject(new Error("execCommand failed"));
+        } catch (err) {
+            reject(err);
+        }
+    });
 }
 
 // Inicialización y eventos DOM
@@ -1511,8 +1456,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const selCarrera = document.getElementById("carrera-select");
     const selNivel = document.getElementById("nivel-select");
     const selModulo = document.getElementById("modulo-select");
-    const selTema = document.getElementById("tema-select");
-    
+
     // Poblar prompts estáticos
     document.getElementById("text-audio").innerText = PROMPT_AUDIO;
     document.getElementById("text-video").innerText = PROMPT_VIDEO;
@@ -1522,7 +1466,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Poblar carreras
     for (const carrera in currData) {
-        let option = document.createElement("option");
+        const option = document.createElement("option");
         option.value = carrera;
         option.text = formatText(carrera);
         selCarrera.add(option);
@@ -1532,14 +1476,12 @@ document.addEventListener("DOMContentLoaded", () => {
     selCarrera.addEventListener("change", function() {
         selNivel.innerHTML = '<option value="">Selecciona un nivel...</option>';
         selModulo.innerHTML = '<option value="">Selecciona un módulo...</option>';
-        selTema.innerHTML = '<option value="">Selecciona un tema...</option>';
         selModulo.disabled = true;
-        selTema.disabled = true;
 
         if (this.value) {
             selNivel.disabled = false;
             for (const nivel in currData[this.value]) {
-                let option = document.createElement("option");
+                const option = document.createElement("option");
                 option.value = nivel;
                 option.text = formatText(nivel);
                 selNivel.add(option);
@@ -1553,14 +1495,12 @@ document.addEventListener("DOMContentLoaded", () => {
     // Al cambiar nivel
     selNivel.addEventListener("change", function() {
         selModulo.innerHTML = '<option value="">Selecciona un módulo...</option>';
-        selTema.innerHTML = '<option value="">Selecciona un tema...</option>';
-        selTema.disabled = true;
 
         if (this.value) {
             selModulo.disabled = false;
             const modulos = currData[selCarrera.value][this.value];
             for (const modulo in modulos) {
-                let option = document.createElement("option");
+                const option = document.createElement("option");
                 option.value = modulo;
                 option.text = formatText(modulo);
                 selModulo.add(option);
@@ -1573,26 +1513,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Al cambiar módulo
     selModulo.addEventListener("change", function() {
-        selTema.innerHTML = '<option value="">Selecciona un tema...</option>';
-
-        if (this.value) {
-            selTema.disabled = false;
-            const temas = currData[selCarrera.value][selNivel.value][this.value];
-            temas.forEach((tema, index) => {
-                let option = document.createElement("option");
-                let temaConNumero = `${index + 1}. ${tema}`;
-                option.value = temaConNumero;
-                option.text = formatText(temaConNumero);
-                selTema.add(option);
-            });
-        } else {
-            selTema.disabled = true;
-        }
-        updateDynamicPrompt();
-    });
-    
-    // Al cambiar tema
-    selTema.addEventListener("change", function() {
         updateDynamicPrompt();
     });
 
@@ -1600,8 +1520,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const carrera = selCarrera.value;
         const nivel = selNivel.value;
         const modulo = selModulo.value;
-        const tema = selTema.value;
-        
+
         // Update Diapositivas
         const elDiapos = document.getElementById("text-diapositivas");
         if (carrera && nivel && modulo) {
@@ -1610,16 +1529,6 @@ document.addEventListener("DOMContentLoaded", () => {
         } else {
             elDiapos.innerText = "Selecciona una Carrera, Nivel y Módulo para generar el prompt dinámico de Diapositivas.";
             elDiapos.style.color = "#94a3b8";
-        }
-        
-        // Update Tema Magistral
-        const elTema = document.getElementById("text-tema");
-        if (carrera && nivel && modulo && tema) {
-            elTema.innerText = generarPromptTema(carrera, nivel, modulo, tema);
-            elTema.style.color = "#f8fafc";
-        } else {
-            elTema.innerText = "Selecciona Carrera, Nivel, Módulo y TEMA para generar el prompt del Tema Magistral.";
-            elTema.style.color = "#94a3b8";
         }
     }
 
@@ -1640,27 +1549,31 @@ document.addEventListener("DOMContentLoaded", () => {
     // Copy logic
     const copyBtns = document.querySelectorAll(".copy-btn");
     const toast = document.getElementById("toast");
+    let toastTimer;
+
+    function showToast(message, isError = false) {
+        toast.textContent = message;
+        toast.style.background = isError ? "#ef4444" : "#10b981";
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+            toast.classList.remove("show");
+        }, 2000);
+    }
 
     copyBtns.forEach(btn => {
         btn.addEventListener("click", () => {
             const targetId = btn.getAttribute("data-target");
             const textToCopy = document.getElementById(targetId).innerText;
-            
+
             if (targetId === "text-diapositivas" && (!selCarrera.value || !selNivel.value || !selModulo.value)) {
-                alert("Por favor, selecciona Carrera, Nivel y Módulo primero.");
-                return;
-            }
-            if (targetId === "text-tema" && (!selCarrera.value || !selNivel.value || !selModulo.value || !selTema.value)) {
-                alert("Por favor, selecciona Carrera, Nivel, Módulo y Tema primero.");
+                showToast("Selecciona Carrera, Nivel y Módulo primero.", true);
                 return;
             }
 
-            navigator.clipboard.writeText(textToCopy).then(() => {
-                toast.classList.add("show");
-                setTimeout(() => {
-                    toast.classList.remove("show");
-                }, 2000);
-            });
+            copyTextWithFallback(textToCopy)
+                .then(() => showToast("¡Copiado al portapapeles!"))
+                .catch(() => showToast("No se pudo copiar automáticamente.", true));
         });
     });
 });
