@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO y Descripción -->
-    <title>EduConnect - Centro de Comando de Prompts</title>
-    <meta name="description" content="Centro de Comando de Prompts IA para NotebookLM — EduConnectRuben. Genera prompts para Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionarios.">
-    <meta name="author" content="EduConnectRuben">
-    <meta name="keywords" content="prompts NotebookLM, EduConnectRuben, IA educación, prompts educativos, BTH Bolivia">
+    <title>EduConnectRuben — Centro de Comando de Prompts v8</title>
+    <meta name="description" content="Centro de Comando de Prompts IA para NotebookLM — EduConnectRuben (Estándar Oficial v22.2). Prompts dinámicos con color automático por módulo: Diapositivas, Infografía, Audio, Video, Guion 30 min, Mapa Mental, Tarjetas y Cuestionario.">
+    <meta name="author" content="EduConnectRuben — Prof. Rubén Condori Lazo">
+    <meta name="keywords" content="prompts NotebookLM, EduConnectRuben, IA educación, prompts educativos, Técnico Medio Bolivia, Estándar v22.2">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="EduConnectRuben — Centro de Comando de Prompts">
-    <meta property="og:description" content="Generador de prompts optimizados para NotebookLM: Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionarios.">
+    <meta property="og:title" content="EduConnectRuben — Centro de Comando de Prompts v8">
+    <meta property="og:description" content="Generador dinámico de prompts para NotebookLM con color oficial automático por módulo (Rojo, Amarillo, Verde, Azul y Violeta).">
     <meta property="og:image" content="images/og-preview.png">
     <meta property="og:locale" content="es_BO">
     <meta property="og:site_name" content="EduConnectRuben | Prompts NotebookLM">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="EduConnectRuben — Centro de Comando de Prompts">
-    <meta name="twitter:description" content="Generador de prompts optimizados para NotebookLM: Diapositivas, Audio, Video, Mapa Mental, Tarjetas y Cuestionarios.">
+    <meta name="twitter:title" content="EduConnectRuben — Centro de Comando de Prompts v8">
+    <meta name="twitter:description" content="Generador dinámico de prompts para NotebookLM con color oficial automático por módulo (Rojo, Amarillo, Verde, Azul y Violeta).">
     <meta name="twitter:image" content="images/og-preview.png">
 
     <!-- PWA -->
     <link rel="manifest" href="instalar/manifest.json">
-    <meta name="theme-color" content="#0ea5e9">
+    <meta name="theme-color" id="meta-theme-color" content="#0ea5e9">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -37,7 +37,7 @@
 
     <!-- Fuentes y Estilos -->
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Botón Instalar PWA Flotante -->
@@ -59,103 +59,232 @@
     <main class="glass-container">
         <header>
             <img src="images/logo.png" alt="EduConnect Logo" class="app-logo">
-            <h1>EduConnect<span>Ruben</span></h1>
-            <p>Centro de Comando de Prompts IA para NotebookLM</p>
+            <div class="header-text">
+                <h1>EduConnect<span>Ruben</span></h1>
+                <p>Centro de Comando de Prompts IA para NotebookLM · <span class="std-tag">Estándar Oficial v22.2</span></p>
+            </div>
         </header>
 
         <section class="controls">
             <div class="input-group">
-                <label for="carrera-select">Carrera</label>
+                <label for="carrera-select">1. Carrera (16 Oficiales)</label>
                 <select id="carrera-select">
                     <option value="">Selecciona una carrera...</option>
                 </select>
             </div>
             <div class="input-group">
-                <label for="nivel-select">Nivel</label>
+                <label for="nivel-select">2. Semestre / Nivel</label>
                 <select id="nivel-select" disabled>
-                    <option value="">Selecciona un nivel...</option>
+                    <option value="">Selecciona un semestre...</option>
                 </select>
             </div>
             <div class="input-group">
-                <label for="modulo-select">Módulo</label>
+                <label for="modulo-select">3. Módulo (Color automático)</label>
                 <select id="modulo-select" disabled>
                     <option value="">Selecciona un módulo...</option>
                 </select>
             </div>
             <div class="input-group">
-                <label for="tema-select">Tema <span style="opacity:0.7;font-weight:400;">(opcional)</span></label>
+                <label for="tema-select">4. Tema <span class="opt-label">(opcional · recomendado)</span></label>
                 <select id="tema-select" disabled>
                     <option value="">Todo el módulo...</option>
                 </select>
             </div>
         </section>
 
+        <!-- Barra dinámica del módulo activo y paleta v22.2 -->
+        <section class="module-status-bar" id="module-status-bar" hidden>
+            <div class="status-left">
+                <span class="mod-color-badge" id="mod-color-badge">MÓDULO I · ROJO</span>
+                <span class="mod-code-pill" id="mod-code-pill">IA-S1-M1</span>
+                <span class="mod-title-preview" id="mod-title-preview"></span>
+            </div>
+            <div class="status-right">
+                <div class="palette-swatches" id="palette-swatches" title="Paleta oficial v22.2 inyectada automáticamente en los prompts">
+                    <span class="swatch-label">Paleta:</span>
+                    <span class="swatch-dot" id="sw-bg" title="Fondo pastel"></span>
+                    <span class="swatch-dot" id="sw-bar" title="Barra principal"></span>
+                    <span class="swatch-dot" id="sw-dark" title="Barra oscura"></span>
+                    <span class="swatch-dot" id="sw-gold" title="Acento dorado"></span>
+                </div>
+                <button type="button" class="style-toggle" id="style-toggle-btn" title="Alternar entre Estilo Pastel Oficial v22.2 y Oscuro Cinematográfico">
+                    <span id="style-toggle-icon">🎨</span>
+                    <span id="style-toggle-label">Pastel v22.2</span>
+                </button>
+            </div>
+        </section>
+
         <section class="prompts-section">
-            <div class="tabs">
-                <button type="button" class="tab-btn active" data-target="prompt-diapositivas">🖥️ Diapositivas</button>
-                <button type="button" class="tab-btn" data-target="prompt-audio">🎧 Audio</button>
-                <button type="button" class="tab-btn" data-target="prompt-video">🎬 Video</button>
-                <button type="button" class="tab-btn" data-target="prompt-mapa">🚀 Mapa Mental</button>
-                <button type="button" class="tab-btn" data-target="prompt-tarjetas">🗂️ Tarjetas</button>
-                <button type="button" class="tab-btn" data-target="prompt-cuestionario">📝 Cuestionario</button>
+            <div class="tabs" role="tablist">
+                <button type="button" class="tab-btn active" role="tab" data-target="prompt-diapositivas">🖥️ Diapositivas</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-infografia">📊 Infografía</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-audio">🎧 Audio</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-video">🎬 Video</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-guion30">📜 Guion 30m</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-mapa">🧠 Mapa</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-tarjetas">🗂️ Tarjetas</button>
+                <button type="button" class="tab-btn" role="tab" data-target="prompt-cuestionario">📝 Cuestionario</button>
             </div>
 
+            <!-- Diapositivas -->
             <div class="tab-content active" id="prompt-diapositivas">
                 <div class="prompt-header">
-                    <h3>Diapositivas del Presentador (Dinámico)</h3>
-                    <button type="button" class="copy-btn" data-target="text-diapositivas">Copiar en 1 clic</button>
+                    <div>
+                        <h3>Diapositivas del Presentador (15 láminas · Color del módulo)</h3>
+                        <p class="prompt-hint">Incluye paleta oficial v22.2, encabezado/pie exactos y los 4 Momentos.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-diapositivas">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-diapositivas" title="Copia el prompt y abre NotebookLM">↗ NotebookLM</button>
+                    </div>
                 </div>
-                <div class="prompt-body" id="text-diapositivas">
-                    Selecciona una Carrera, Nivel y Módulo (y opcionalmente un Tema) para generar el prompt dinámico de Diapositivas.
-                </div>
+                <div class="prompt-body" id="text-diapositivas"></div>
             </div>
 
+            <!-- Infografía -->
+            <div class="tab-content" id="prompt-infografia">
+                <div class="prompt-header">
+                    <div>
+                        <h3>Infografía Visual del Tema (Color oficial del módulo)</h3>
+                        <p class="prompt-hint">Pégalo en <strong>NotebookLM → Infografía → Personalizar</strong> para una lámina idéntica al estilo de tu libro.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-infografia">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-infografia">↗ NotebookLM</button>
+                    </div>
+                </div>
+                <div class="prompt-body" id="text-infografia"></div>
+            </div>
+
+            <!-- Audio -->
             <div class="tab-content" id="prompt-audio">
                 <div class="prompt-header">
-                    <h3>Resumen de Audio / Podcast (Universal)</h3>
-                    <button type="button" class="copy-btn" data-target="text-audio">Copiar en 1 clic</button>
+                    <div>
+                        <h3>Resumen de Audio / Podcast (Dinámico · Bolivia)</h3>
+                        <p class="prompt-hint">💡 En NotebookLM → Audio Overview → Personalizar → elige duración <strong>Larga (Longer)</strong> para alcanzar 20–30 min.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-audio">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-audio">↗ NotebookLM</button>
+                    </div>
                 </div>
                 <div class="prompt-body" id="text-audio"></div>
             </div>
 
+            <!-- Video Overview -->
             <div class="tab-content" id="prompt-video">
                 <div class="prompt-header">
-                    <h3>Resumen de Video (Universal)</h3>
-                    <button type="button" class="copy-btn" data-target="text-video">Copiar en 1 clic</button>
+                    <div>
+                        <h3>Video Overview — NotebookLM (Color del módulo)</h3>
+                        <p class="prompt-hint">💡 Optimizado para la duración real de NotebookLM Video (~6–10 min). Para clase extensa usa <strong>📜 Guion 30m</strong>.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-video">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-video">↗ NotebookLM</button>
+                    </div>
                 </div>
                 <div class="prompt-body" id="text-video"></div>
             </div>
 
+            <!-- Guion 30 min -->
+            <div class="tab-content" id="prompt-guion30">
+                <div class="prompt-header">
+                    <div>
+                        <h3>Guion Clase Magistral — 30 minutos (25 escenas)</h3>
+                        <p class="prompt-hint">Ideal para chat de NotebookLM, grabación propia, TTS o edición en CapCut con la paleta exacta del módulo.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-guion30">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-guion30">↗ NotebookLM</button>
+                    </div>
+                </div>
+                <div class="prompt-body" id="text-guion30"></div>
+            </div>
+
+            <!-- Mapa Mental -->
             <div class="tab-content" id="prompt-mapa">
                 <div class="prompt-header">
-                    <h3>Mapa Mental (Universal)</h3>
-                    <button type="button" class="copy-btn" data-target="text-mapa">Copiar en 1 clic</button>
+                    <div>
+                        <h3>Mapa Mental Vertical (4 Momentos)</h3>
+                        <p class="prompt-hint">Esquema jerárquico basado 100% en las fuentes del módulo/tema seleccionado.</p>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-mapa">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-mapa">↗ NotebookLM</button>
+                    </div>
                 </div>
                 <div class="prompt-body" id="text-mapa"></div>
             </div>
 
+            <!-- Tarjetas -->
             <div class="tab-content" id="prompt-tarjetas">
                 <div class="prompt-header">
-                    <h3>Tarjetas Didácticas (Universal)</h3>
-                    <button type="button" class="copy-btn" data-target="text-tarjetas">Copiar en 1 clic</button>
+                    <div>
+                        <h3>Tarjetas Didácticas (Flashcards + Mini-Glosario)</h3>
+                        <div class="mini-controls">
+                            <label>Cantidad:
+                                <select id="tarjetas-count" class="mini-select">
+                                    <option value="10">10</option>
+                                    <option value="15" selected>15</option>
+                                    <option value="20">20</option>
+                                </select>
+                            </label>
+                            <label>Dificultad:
+                                <select id="tarjetas-diff" class="mini-select">
+                                    <option value="Básico">Básico</option>
+                                    <option value="Medio" selected>Medio</option>
+                                    <option value="Difícil">Difícil</option>
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-tarjetas">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-tarjetas">↗ NotebookLM</button>
+                    </div>
                 </div>
                 <div class="prompt-body" id="text-tarjetas"></div>
             </div>
 
+            <!-- Cuestionario -->
             <div class="tab-content" id="prompt-cuestionario">
                 <div class="prompt-header">
-                    <h3>Cuestionario (Universal)</h3>
-                    <button type="button" class="copy-btn" data-target="text-cuestionario">Copiar en 1 clic</button>
+                    <div>
+                        <h3>Cuestionario Práctico (Alineado a Parte A · 50 pts)</h3>
+                        <div class="mini-controls">
+                            <label>Preguntas:
+                                <select id="quiz-count" class="mini-select">
+                                    <option value="10">10</option>
+                                    <option value="15" selected>15</option>
+                                    <option value="20">20</option>
+                                </select>
+                            </label>
+                            <label>Dificultad:
+                                <select id="quiz-diff" class="mini-select">
+                                    <option value="Básico">Básico</option>
+                                    <option value="Medio" selected>Medio</option>
+                                    <option value="Difícil">Difícil</option>
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="header-actions">
+                        <button type="button" class="copy-btn primary-copy" data-target="text-cuestionario">📋 Copiar prompt</button>
+                        <button type="button" class="open-nb-btn" data-target="text-cuestionario">↗ NotebookLM</button>
+                    </div>
                 </div>
                 <div class="prompt-body" id="text-cuestionario"></div>
             </div>
         </section>
+
+        <footer class="app-footer">
+            Academia Educativa <strong>“EduConnectRubén”</strong> · Autor: Prof. Rubén Condori Lazo · Bolivia · 100% Gratuita
+        </footer>
     </main>
 
     <div id="toast" class="toast">¡Copiado al portapapeles!</div>
 
     <script src="app.js"></script>
-    <!-- script para instalar a pantalla -->
     <script src="instalar/pwa.js"></script>
 </body>
 </html>

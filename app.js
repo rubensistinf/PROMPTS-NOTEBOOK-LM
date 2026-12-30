@@ -1689,529 +1689,749 @@ const currData = {
             ]
         }
     },
-    "14. [FOT] Fotografía, Video y Edición Profesional": {
+    "14. [ENF] Enfermería": {
         "Semestre 1 — Nivel Técnico Básico": {
-            "Módulo 1: Composición Visual": [
-                "FOT-S1-M1-T1: Qué Hace Impactante una Foto",
-                "FOT-S1-M1-T2: Regla de Tercios y Simetría",
-                "FOT-S1-M1-T3: Ángulos y Planos Narrativos",
-                "FOT-S1-M1-T4: Limpiar Fondos y Distracciones"
+            "Módulo 1: Ética y Bioseguridad": [
+                "ENF-S1-M1-T1: Rol de la Enfermería y Ética",
+                "ENF-S1-M1-T2: Lavado de Manos y EPP",
+                "ENF-S1-M1-T3: Manejo de Residuos Biológicos",
+                "ENF-S1-M1-T4: Confidencialidad y Trato Humano"
             ],
-            "Módulo 2: Triángulo Exposición": [
-                "FOT-S1-M2-T1: Modo Automático vs. Manual/Pro",
-                "FOT-S1-M2-T2: Apertura y Fondo Desenfocado",
-                "FOT-S1-M2-T3: Velocidad y Congelar Movimiento",
-                "FOT-S1-M2-T4: ISO y Control del Ruido Digital"
+            "Módulo 2: Anatomía Humana Base": [
+                "ENF-S1-M2-T1: Célula, Tejidos y Sistemas",
+                "ENF-S1-M2-T2: Sistema Óseo y Muscular",
+                "ENF-S1-M2-T3: Sistema Circulatorio y Respiratorio",
+                "ENF-S1-M2-T4: Digestivo, Nervioso y Renal"
             ],
-            "Módulo 3: Luz Natural y Color": [
-                "FOT-S1-M3-T1: Luz Dura vs. Luz Suave",
-                "FOT-S1-M3-T2: Usar Ventanas y Rebote Casero",
-                "FOT-S1-M3-T3: Balance de Blancos y Tonos Reales",
-                "FOT-S1-M3-T4: Fotografía en Interiores"
+            "Módulo 3: Signos Vitales": [
+                "ENF-S1-M3-T1: Temperatura y Fiebre",
+                "ENF-S1-M3-T2: Pulso y Frecuencia Cardíaca",
+                "ENF-S1-M3-T3: Frecuencia Respiratoria",
+                "ENF-S1-M3-T4: Presión Arterial y Registro"
             ],
-            "Módulo 4: Foto con Celular Pro": [
-                "FOT-S1-M4-T1: Limpiar Lente y Bloquear Enfoque",
-                "FOT-S1-M4-T2: Uso de Cuadrícula y Modo Pro",
-                "FOT-S1-M4-T3: Fotos de Día y de Noche",
-                "FOT-S1-M4-T4: Accesorios Útiles Económicos"
+            "Módulo 4: Higiene y Asepsia": [
+                "ENF-S1-M4-T1: Asepsia vs. Antisepsia",
+                "ENF-S1-M4-T2: Desinfección y Esterilización",
+                "ENF-S1-M4-T3: Higiene del Entorno Clínico",
+                "ENF-S1-M4-T4: Prevención de Infecciones"
             ],
-            "Módulo 5: Serie Fotográfica": [
-                "FOT-S1-M5-T1: Elegir Tema y Coherencia Visual",
-                "FOT-S1-M5-T2: Selección y Descarte Inteligente",
-                "FOT-S1-M5-T3: Respaldo y Orden de Carpetas",
-                "FOT-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
+            "Módulo 5: Ficha de Atención": [
+                "ENF-S1-M5-T1: Entrevista y Anamnesis Base",
+                "ENF-S1-M5-T2: Registro Ordenado de Signos",
+                "ENF-S1-M5-T3: Alertas y Derivación Oportuna",
+                "ENF-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
             ]
         },
         "Semestre 2 — Nivel Técnico Auxiliar": {
-            "Módulo 6: Foto de Producto": [
-                "FOT-S2-M1-T1: Preparar el Producto y Limpieza",
-                "FOT-S2-M1-T2: Armar Mini Set en Casa",
-                "FOT-S2-M1-T3: Comida, Ropa y Cosméticos",
-                "FOT-S2-M1-T4: Fotos para Catálogo y WhatsApp"
+            "Módulo 6: Primeros Auxilios": [
+                "ENF-S2-M1-T1: Evaluación Inicial y Cadena Vida",
+                "ENF-S2-M1-T2: Heridas, Quemaduras y Vendajes",
+                "ENF-S2-M1-T3: Atragantamiento y RCP Base",
+                "ENF-S2-M1-T4: Inmovilización y Traslado Seguro"
             ],
-            "Módulo 7: Retrato y Dirección": [
-                "FOT-S2-M2-T1: Hacer Sentir Cómoda a la Persona",
-                "FOT-S2-M2-T2: Luz para Favorecer el Rostro",
-                "FOT-S2-M2-T3: Poses Simples para Mujeres/Hombres",
-                "FOT-S2-M2-T4: Sesiones Familiares y 15 Años"
+            "Módulo 7: Cuidado del Paciente": [
+                "ENF-S2-M2-T1: Tendido de Cama y Confort",
+                "ENF-S2-M2-T2: Baño, Aseo y Movilización",
+                "ENF-S2-M2-T3: Prevención de Úlceras (UPP)",
+                "ENF-S2-M2-T4: Apoyo en Alimentación Asistida"
             ],
-            "Módulo 8: Cobertura de Eventos": [
-                "FOT-S2-M3-T1: Reunión Previa y Lista de Fotos",
-                "FOT-S2-M3-T2: Baterías, Tarjetas y Doble Copia",
-                "FOT-S2-M3-T3: Fotos en Poca Luz con Cuidado",
-                "FOT-S2-M3-T4: Entrega Rápida y Profesional"
+            "Módulo 8: Salud Comunitaria": [
+                "ENF-S2-M3-T1: Promoción y Educación en Salud",
+                "ENF-S2-M3-T2: Visita Domiciliaria Ordenada",
+                "ENF-S2-M3-T3: Saneamiento y Agua Segura",
+                "ENF-S2-M3-T4: Interculturalidad en Bolivia"
             ],
-            "Módulo 9: Retoque Fotográfico": [
-                "FOT-S2-M4-T1: Flujo en Lightroom / Snapseed",
-                "FOT-S2-M4-T2: Exposición, Contraste y Color",
-                "FOT-S2-M4-T3: Retoque Sutil Sin Deformar",
-                "FOT-S2-M4-T4: Presets y Consistencia de Serie"
+            "Módulo 9: Farmacología (Ref.)": [
+                "ENF-S2-M4-T1: Vías de Administración (Teoría)",
+                "ENF-S2-M4-T2: Los Correctos de Seguridad",
+                "ENF-S2-M4-T3: Conservación y Cadena de Frío",
+                "ENF-S2-M4-T4: Alerta de Reacciones Adversas"
             ],
-            "Módulo 10: Portafolio Inicial": [
-                "FOT-S2-M5-T1: Elegir tus 15 Mejores Fotos",
-                "FOT-S2-M5-T2: Galería Web o PDF Limpio",
-                "FOT-S2-M5-T3: Marca de Agua y Derechos",
-                "FOT-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
+            "Módulo 10: Atención Inicial": [
+                "ENF-S2-M5-T1: Armar Botiquín Técnico Base",
+                "ENF-S2-M5-T2: Simulación de Triaje Básico",
+                "ENF-S2-M5-T3: Comunicación con la Familia",
+                "ENF-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
             ]
         },
         "Semestre 3 — Nivel Técnico Medio I": {
-            "Módulo 11: Guion y Tomas": [
-                "FOT-S3-M1-T1: Estructura: Gancho, Valor y Cierre",
-                "FOT-S3-M1-T2: Lista de Tomas (A-Roll / B-Roll)",
-                "FOT-S3-M1-T3: Storyboard Simple en Papel",
-                "FOT-S3-M1-T4: Evitar Improvisación Costosa"
+            "Módulo 11: Materno-Infantil": [
+                "ENF-S3-M1-T1: Cuidados en el Embarazo (Ref.)",
+                "ENF-S3-M1-T2: Señales de Alarma Obstétrica",
+                "ENF-S3-M1-T3: Atención del Recién Nacido",
+                "ENF-S3-M1-T4: Crecimiento y Desarrollo (CRE)"
             ],
-            "Módulo 12: Grabación Estable": [
-                "FOT-S3-M2-T1: 24, 30 y 60 FPS (Cuándo Usar)",
-                "FOT-S3-M2-T2: Regla del Doble de Obturación",
-                "FOT-S3-M2-T3: Movimientos Suaves a Mano/Trípode",
-                "FOT-S3-M2-T4: Grabar en 9:16 y 16:9"
+            "Módulo 12: Adulto Mayor": [
+                "ENF-S3-M2-T1: Cambios Fisiológicos del Envejecer",
+                "ENF-S3-M2-T2: Prevención de Caídas en Casa",
+                "ENF-S3-M2-T3: Cuidado en Hipertensión y Diabetes",
+                "ENF-S3-M2-T4: Acompañamiento Afectivo y Digno"
             ],
-            "Módulo 13: Audio para Video": [
-                "FOT-S3-M3-T1: El Audio es el 50% del Video",
-                "FOT-S3-M3-T2: Corbatero, Direccional y Distancia",
-                "FOT-S3-M3-T3: Reducir Viento y Eco al Grabar",
-                "FOT-S3-M3-T4: Sincronizar Voz y Música"
+            "Módulo 13: Nutrición Preventiva": [
+                "ENF-S3-M3-T1: Alimentación Equilibrada Local",
+                "ENF-S3-M3-T2: Prevención de Anemia y Desnutrición",
+                "ENF-S3-M3-T3: Hidratación y Sueros Orales",
+                "ENF-S3-M3-T4: Dietas Blandas de Apoyo"
             ],
-            "Módulo 14: Iluminación de Video": [
-                "FOT-S3-M4-T1: Luz Principal, Relleno y Contraluz",
-                "FOT-S3-M4-T2: Aros, Paneles LED y Difusores",
-                "FOT-S3-M4-T3: Evitar Parpadeo (Flicker)",
-                "FOT-S3-M4-T4: Crear Ambientes Cálidos/Fríos"
+            "Módulo 14: Vacunas y Control": [
+                "ENF-S3-M4-T1: Esquema Nacional PAI (Ref.)",
+                "ENF-S3-M4-T2: Cadena de Frío y Termos",
+                "ENF-S3-M4-T3: Registro y Carnet de Vacunación",
+                "ENF-S3-M4-T4: Vigilancia Epidemiológica Base"
             ],
-            "Módulo 15: Rodaje Comercial": [
-                "FOT-S3-M5-T1: Coordinar Locación y Tiempos",
-                "FOT-S3-M5-T2: Checklist de Rodaje Completo",
-                "FOT-S3-M5-T3: Respaldo Inmediato de Clips",
-                "FOT-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
+            "Módulo 15: Plan Comunitario": [
+                "ENF-S3-M5-T1: Diagnóstico Rápido de Barrio",
+                "ENF-S3-M5-T2: Feria o Charla Educativa",
+                "ENF-S3-M5-T3: Indicadores Básicos de Salud",
+                "ENF-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
             ]
         },
         "Semestre 4 — Nivel Técnico Medio II": {
-            "Módulo 16: Edición Narrativa": [
-                "FOT-S4-M1-T1: Ordenar Clips y Proxy Rápido",
-                "FOT-S4-M1-T2: Cortes en Movimiento (J y L)",
-                "FOT-S4-M1-T3: Estructura Para Redes y YouTube",
-                "FOT-S4-M1-T4: CapCut Pro vs. DaVinci Resolve"
+            "Módulo 16: Apoyo en Urgencias": [
+                "ENF-S4-M1-T1: Clasificación Triaje Básico",
+                "ENF-S4-M1-T2: Oxigenoterapia (Ref. Teórica)",
+                "ENF-S4-M1-T3: Shock, Desmayo y Convulsiones",
+                "ENF-S4-M1-T4: Derivación y Reporte SBAR"
             ],
-            "Módulo 17: Color y Corrección": [
-                "FOT-S4-M2-T1: Corrección Primaria (Luz y Blanco)",
-                "FOT-S4-M2-T2: Igualar Dos Cámaras Distintas",
-                "FOT-S4-M2-T3: LUTs y Etalonaje Con Gusto",
-                "FOT-S4-M2-T4: Cuidar Tonos de Piel Naturales"
+            "Módulo 17: Laboratorio (Ref.)": [
+                "ENF-S4-M2-T1: Bioseguridad en Toma de Muestras",
+                "ENF-S4-M2-T2: Rotulado y Transporte Seguro",
+                "ENF-S4-M2-T3: Glucemia Capilar (Teoría)",
+                "ENF-S4-M2-T4: Interpretación Básica de Reportes"
             ],
-            "Módulo 18: Títulos y Mezcla": [
-                "FOT-S4-M3-T1: Títulos Limpios y Zona Segura",
-                "FOT-S4-M3-T2: Subtítulos que Retienen Atención",
-                "FOT-S4-M3-T3: Efectos de Sonido y Volumen",
-                "FOT-S4-M3-T4: Exportación Óptima Sin Perder Calidad"
+            "Módulo 18: Salud Mental y Trato": [
+                "ENF-S4-M3-T1: Primeros Auxilios Psicológicos",
+                "ENF-S4-M3-T2: Escucha Activa y Empatía",
+                "ENF-S4-M3-T3: Manejo del Estrés del Cuidador",
+                "ENF-S4-M3-T4: Prevención de Violencia"
             ],
-            "Módulo 19: Gestión y Ética": [
-                "FOT-S4-M4-T1: Regla 3-2-1 para Fotos y Videos",
-                "FOT-S4-M4-T2: Permiso de Uso de Imagen",
-                "FOT-S4-M4-T3: Música Con Licencia Segura",
-                "FOT-S4-M4-T4: Entregas Puntuales al Cliente"
+            "Módulo 19: Gestión de Posta": [
+                "ENF-S4-M4-T1: Organización de Consultorio",
+                "ENF-S4-M4-T2: Inventario y Stock de Insumos",
+                "ENF-S4-M4-T3: Reportes e Historias Clínicas",
+                "ENF-S4-M4-T4: Costos y Presupuesto Básico (Bs.)"
             ],
-            "Módulo 20: Negocio y Egreso": [
-                "FOT-S4-M5-T1: Tarifas de Foto, Video y Reels (Bs.)",
-                "FOT-S4-M5-T2: Contratos y Anticipos Claros",
-                "FOT-S4-M5-T3: Showreel / Portafolio Final",
-                "FOT-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+            "Módulo 20: Base Universitaria": [
+                "ENF-S4-M5-T1: Resumen de Competencias ENF",
+                "ENF-S4-M5-T2: Normativa y Ética en Salud (BO)",
+                "ENF-S4-M5-T3: Puente a Licenciatura Universitaria",
+                "ENF-S4-M5-T4: Proyecto Final Medio II (100 pts)"
             ]
         }
     },
-    "15. [VET] Auxiliar Veterinario y Estética Canina": {
+    "15. [VET] Veterinaria": {
         "Semestre 1 — Nivel Técnico Básico": {
-            "Módulo 1: Rol y Ética Animal": [
-                "VET-S1-M1-T1: Alcance del Auxiliar vs. Médico",
+            "Módulo 1: Ética Animal": [
+                "VET-S1-M1-T1: Historia y Rol de la Veterinaria",
                 "VET-S1-M1-T2: Las 5 Libertades del Bienestar",
-                "VET-S1-M1-T3: Trato Compasivo y Sin Maltrato",
-                "VET-S1-M1-T4: Comunicación Clara con Tutores"
+                "VET-S1-M1-T3: Ética y Tenencia Responsable",
+                "VET-S1-M1-T4: Legislación y Protección Animal"
             ],
-            "Módulo 2: Anatomía Básica": [
-                "VET-S1-M2-T1: Órganos y Sistemas Principales",
-                "VET-S1-M2-T2: Dientes, Piel, Pelaje y Uñas",
-                "VET-S1-M2-T3: Signos Vitales Normales (Ref.)",
-                "VET-S1-M2-T4: Lenguaje Corporal y Estrés"
+            "Módulo 2: Anatomía Animal I": [
+                "VET-S1-M2-T1: Regiones Corporales Comparadas",
+                "VET-S1-M2-T2: Esqueleto y Articulaciones",
+                "VET-S1-M2-T3: Sistema Muscular y Locomoción",
+                "VET-S1-M2-T4: Tegumento: Piel, Pelo y Cascos"
             ],
-            "Módulo 3: Manejo y Sujeción": [
-                "VET-S1-M3-T1: Aproximación Segura y Calma",
-                "VET-S1-M3-T2: Uso Responsable de Bozales",
-                "VET-S1-M3-T3: Manejo Suave de Gatos",
-                "VET-S1-M3-T4: Prevención de Mordeduras y Araños"
+            "Módulo 3: Biología y Genética": [
+                "VET-S1-M3-T1: Célula Animal y Tejidos Básicos",
+                "VET-S1-M3-T2: Principios de Genética y Razas",
+                "VET-S1-M3-T3: Homeostasis y Adaptación",
+                "VET-S1-M3-T4: Evolución y Especies Domésticas"
             ],
-            "Módulo 4: Bioseguridad Clínica": [
-                "VET-S1-M4-T1: Lavado y Desinfección de Mesas",
-                "VET-S1-M4-T2: Limpieza de Jaulas y Herramientas",
-                "VET-S1-M4-T3: Prevención de Zoonosis Comunes",
-                "VET-S1-M4-T4: Manejo Seguro de Residuos"
+            "Módulo 4: Bioseguridad Animal": [
+                "VET-S1-M4-T1: Zoonosis: Riesgos y Prevención",
+                "VET-S1-M4-T2: Higiene, Desinfección y EPP",
+                "VET-S1-M4-T3: Manejo de Residuos Veterinarios",
+                "VET-S1-M4-T4: Aislamiento de Casos Sospechosos"
             ],
-            "Módulo 5: Atención Inicial": [
-                "VET-S1-M5-T1: Tomar Datos de Mascota y Tutor",
-                "VET-S1-M5-T2: Observación Visual Sin Diagnosticar",
-                "VET-S1-M5-T3: Derivar Urgencias al Veterinario",
+            "Módulo 5: Manejo y Sujeción": [
+                "VET-S1-M5-T1: Lenguaje Corporal y Estrés",
+                "VET-S1-M5-T2: Sujeción Segura en Perros/Gatos",
+                "VET-S1-M5-T3: Contención Básica en Rumiantes",
                 "VET-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
             ]
         },
         "Semestre 2 — Nivel Técnico Auxiliar": {
-            "Módulo 6: Cosmética e Higiene": [
-                "VET-S2-M1-T1: Tipos de Pelaje y Frecuencia",
-                "VET-S2-M1-T2: Elegir Shampoo Seguro por Piel",
-                "VET-S2-M1-T3: Protección de Oídos y Ojos",
-                "VET-S2-M1-T4: Detectar Pulgas o Irritaciones"
+            "Módulo 6: Anatomía Animal II": [
+                "VET-S2-M1-T1: Sistema Digestivo Comparado",
+                "VET-S2-M1-T2: Respiratorio y Cardiovascular",
+                "VET-S2-M1-T3: Sistema Urinario y Reproductor",
+                "VET-S2-M1-T4: Sistema Nervioso y Sentidos"
             ],
-            "Módulo 7: Baño y Secado Pro": [
-                "VET-S2-M2-T1: Cepillado Previo al Baño",
-                "VET-S2-M2-T2: Baño en 2 Pasos y Enjuague Total",
-                "VET-S2-M2-T3: Secado Seguro Sin Quemar",
-                "VET-S2-M2-T4: Desenredo Sin Tirar ni Lastimar"
+            "Módulo 7: Signos Vitales Vet.": [
+                "VET-S2-M2-T1: Temperatura, Pulso y Respiración",
+                "VET-S2-M2-T2: Mucosas y Llenado Capilar",
+                "VET-S2-M2-T3: Exploración Física Sistemática",
+                "VET-S2-M2-T4: Historia Clínica y Registro"
             ],
-            "Módulo 8: Uñas, Oídos y Dientes": [
-                "VET-S2-M3-T1: Corte Seguro de Uñas (Vena)",
-                "VET-S2-M3-T2: Limpieza Externa de Oídos",
-                "VET-S2-M3-T3: Higiene Bucal Preventiva",
-                "VET-S2-M3-T4: Cuándo Detener y Derivar"
+            "Módulo 8: Parasitología Base": [
+                "VET-S2-M3-T1: Parásitos Externos (Garrapatas/Pulgas)",
+                "VET-S2-M3-T2: Parásitos Internos y Ciclos",
+                "VET-S2-M3-T3: Desparasitación Preventiva",
+                "VET-S2-M3-T4: Control Ambiental en Corrales"
             ],
-            "Módulo 9: Peluquería Canina": [
-                "VET-S2-M4-T1: Herramientas y Cuidado de Cuchillas",
-                "VET-S2-M4-T2: Cortes Higiénicos y de Verano",
-                "VET-S2-M4-T3: Arreglo de Patas, Cara y Cola",
-                "VET-S2-M4-T4: Acabados Suaves y Seguros"
+            "Módulo 9: Vacunas y Microbios": [
+                "VET-S2-M4-T1: Bacterias, Virus y Hongos Base",
+                "VET-S2-M4-T2: Inmunidad y Calendarios Vacunales",
+                "VET-S2-M4-T3: Cadena de Frío en Biológicos",
+                "VET-S2-M4-T4: Prevención de Rabia y Brotes"
             ],
-            "Módulo 10: Estética Emprendida": [
-                "VET-S2-M5-T1: Flujo Completo de Cita Canina",
-                "VET-S2-M5-T2: Ambiente Tranquilo Sin Estrés",
-                "VET-S2-M5-T3: Tarifas por Tamaño y Manto (Bs.)",
+            "Módulo 10: Nutrición Animal": [
+                "VET-S2-M5-T1: Nutrientes en Perros y Gatos",
+                "VET-S2-M5-T2: Alimentación en Rumiantes/Aves",
+                "VET-S2-M5-T3: Dietas por Edad y Producción",
                 "VET-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
             ]
         },
         "Semestre 3 — Nivel Técnico Medio I": {
-            "Módulo 11: Nutrición Práctica": [
-                "VET-S3-M1-T1: Necesidades: Cachorro a Senior",
-                "VET-S3-M1-T2: Leer Etiquetas de Alimento",
-                "VET-S3-M1-T3: Alimentos Prohibidos y Tóxicos",
-                "VET-S3-M1-T4: Hidratación y Control de Peso"
+            "Módulo 11: Animales Menores": [
+                "VET-S3-M1-T1: Consultas Frecuentes Caninos/Felinos",
+                "VET-S3-M1-T2: Enfermedades Cutáneas y Digestivas",
+                "VET-S3-M1-T3: Higiene Preventiva y Dental",
+                "VET-S3-M1-T4: Educación al Tutor de Mascota"
             ],
-            "Módulo 12: Prevención Sanitaria": [
-                "VET-S3-M2-T1: Por Qué es Clave Vacunar (Ref.)",
-                "VET-S3-M2-T2: Control de Parásitos Externos",
-                "VET-S3-M2-T3: Importancia del Carnet Sanitario",
-                "VET-S3-M2-T4: Nunca Automedicar Mascotas"
+            "Módulo 12: Bovinos y Camélidos": [
+                "VET-S3-M2-T1: Ganadería y Altiplano en Bolivia",
+                "VET-S3-M2-T2: Manejo Sanitario de Llamas/Alpacas",
+                "VET-S3-M2-T3: Sanidad Preventiva en Bovinos",
+                "VET-S3-M2-T4: Control Productivo y Registros"
             ],
-            "Módulo 13: Animales de Granja": [
-                "VET-S3-M3-T1: Higiene y Agua en Aves y Cuyes",
-                "VET-S3-M3-T2: Cuidados Básicos de Conejos",
-                "VET-S3-M3-T3: Limpieza de Corrales y Bioseguridad",
-                "VET-S3-M3-T4: Señales de Alerta para Llamar Vet."
+            "Módulo 13: Aves, Cerdos, Ovinos": [
+                "VET-S3-M3-T1: Sanidad en Granjas Avícolas",
+                "VET-S3-M3-T2: Manejo Básico en Porcinos",
+                "VET-S3-M3-T3: Cuidado Sanitario en Ovinos/Caprinos",
+                "VET-S3-M3-T4: Bioseguridad en Producción Animal"
             ],
-            "Módulo 14: Cuidados en Casa": [
-                "VET-S3-M4-T1: Acondicionar Casa para Cachorro",
-                "VET-S3-M4-T2: Paseo Seguro y Enriquecimiento",
-                "VET-S3-M4-T3: Cuidados del Perro/Gato Mayor",
-                "VET-S3-M4-T4: Guía de Orientación al Tutor"
+            "Módulo 14: Reproducción Animal": [
+                "VET-S3-M4-T1: Ciclo Estral y Gestación Base",
+                "VET-S3-M4-T2: Asistencia Básica en Parto (Ref.)",
+                "VET-S3-M4-T3: Cuidado Neonatal y Calostro",
+                "VET-S3-M4-T4: Registros Reproductivos"
             ],
-            "Módulo 15: Plan Preventivo": [
-                "VET-S3-M5-T1: Ficha de Seguimiento Preventivo",
-                "VET-S3-M5-T2: Taller Breve para Tutores",
-                "VET-S3-M5-T3: Registro de Peluquería y Cuidados",
+            "Módulo 15: Farmacología (Ref.)": [
+                "VET-S3-M5-T1: Grupos Farmacológicos (Teoría)",
+                "VET-S3-M5-T2: Cálculo de Dosis (Solo Referencia)",
+                "VET-S3-M5-T3: Vías de Aplicación (Ref.)",
                 "VET-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
             ]
         },
         "Semestre 4 — Nivel Técnico Medio II": {
-            "Módulo 16: Primeros Auxilios Base": [
-                "VET-S4-M1-T1: Botiquín Básico (Sin Fármacos)",
-                "VET-S4-M1-T2: Controlar Sangrado y Golpe Calor",
-                "VET-S4-M1-T3: Intoxicación: Qué NO Hacer",
-                "VET-S4-M1-T4: Traslado Seguro de Emergencia"
+            "Módulo 16: Urgencias Vet.": [
+                "VET-S4-M1-T1: Triaje Rápido en Animales",
+                "VET-S4-M1-T2: Hemorragias, Golpes y Fracturas",
+                "VET-S4-M1-T3: Intoxicaciones Comunes en Casa",
+                "VET-S4-M1-T4: Estabilización y Derivación"
             ],
-            "Módulo 17: Apoyo en Veterinaria": [
-                "VET-S4-M2-T1: Atención Empática en Recepción",
-                "VET-S4-M2-T2: Agenda de Citas y Recordatorios",
-                "VET-S4-M2-T3: Orden de Historias y Carnets",
-                "VET-S4-M2-T4: Inventario de Alimentos/Accesorios"
+            "Módulo 17: Laboratorio Vet.": [
+                "VET-S4-M2-T1: Toma y Rotulado de Muestras",
+                "VET-S4-M2-T2: Coprología y Frotis (Ref.)",
+                "VET-S4-M2-T3: Bioseguridad en Microscopía",
+                "VET-S4-M2-T4: Lectura Base de Reportes Clínicos"
             ],
-            "Módulo 18: Hotel y Paseos": [
-                "VET-S4-M3-T1: Protocolos de Paseo con Correa",
-                "VET-S4-M3-T2: Guardería Diurna Segura",
-                "VET-S4-M3-T3: Contratos y Ficha de Emergencia",
-                "VET-S4-M3-T4: Fotos y Reporte Diario al Tutor"
+            "Módulo 18: Instrumentación Vet.": [
+                "VET-S4-M3-T1: Instrumental Quirúrgico Básico",
+                "VET-S4-M3-T2: Asepsia y Esterilización (Autoclave)",
+                "VET-S4-M3-T3: Preparación del Campo (Apoyo)",
+                "VET-S4-M3-T4: Cuidados Postoperatorios y Monitoreo"
             ],
-            "Módulo 19: Gestión y Costos (Bs.)": [
-                "VET-S4-M4-T1: Costo Real por Baño y Corte (Bs.)",
-                "VET-S4-M4-T2: Bioseguridad en Local o Domicilio",
-                "VET-S4-M4-T3: Marketing Responsable de Mascotas",
-                "VET-S4-M4-T4: Fidelización y Citas Mensuales"
+            "Módulo 19: Gestión Clínica (Bs.)": [
+                "VET-S4-M4-T1: Organización de Clínica Veterinaria",
+                "VET-S4-M4-T2: Costos, Inventario y Proveedores",
+                "VET-S4-M4-T3: Atención al Cliente y Seguimiento",
+                "VET-S4-M4-T4: Bioética y Normativa SENASAG (BO)"
             ],
-            "Módulo 20: Negocio y Egreso": [
-                "VET-S4-M5-T1: Armar Salón o Servicio Móvil",
-                "VET-S4-M5-T2: Portafolio de Bienestar y Estética",
-                "VET-S4-M5-T3: Compromiso Ético y Legal",
-                "VET-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+            "Módulo 20: Base Universitaria": [
+                "VET-S4-M5-T1: Integración de Ciencias Veterinarias",
+                "VET-S4-M5-T2: Plan de Estudio y Especialidades",
+                "VET-S4-M5-T3: Puente a Medicina Vet. y Zootecnia",
+                "VET-S4-M5-T4: Proyecto Final Medio II (100 pts)"
             ]
         }
     },
-    "16. [FIS] Masoterapia y Asistente en Rehabilitación": {
+    "16. [FIS] Fisioterapia": {
         "Semestre 1 — Nivel Técnico Básico": {
-            "Módulo 1: Rol y Límites Éticos": [
-                "FIS-S1-M1-T1: Alcance de Masoterapia y Apoyo",
-                "FIS-S1-M1-T2: Qué Solo Hace el Fisioterapeuta",
-                "FIS-S1-M1-T3: Consentimiento y Trato Digno",
-                "FIS-S1-M1-T4: Señales de Alerta (Derivar Médico)"
+            "Módulo 1: Ética y Rol Fisio.": [
+                "FIS-S1-M1-T1: Historia y Campo de la Fisioterapia",
+                "FIS-S1-M1-T2: Ética, Respeto y Consentimiento",
+                "FIS-S1-M1-T3: Límites y Derivación Médica",
+                "FIS-S1-M1-T4: Trabajo en Equipo de Salud"
             ],
-            "Módulo 2: Anatomía Funcional": [
-                "FIS-S1-M2-T1: Planos y Movimientos del Cuerpo",
-                "FIS-S1-M2-T2: Principales Grupos Musculares",
-                "FIS-S1-M2-T3: Columna Vertebral y Postura",
-                "FIS-S1-M2-T4: Puntos Sensibles a Evitar"
+            "Módulo 2: Anatomía Locomotora": [
+                "FIS-S1-M2-T1: Huesos y Articulaciones Clave",
+                "FIS-S1-M2-T2: Músculos del Tronco y Columna",
+                "FIS-S1-M2-T3: Miembro Superior: Hombro a Mano",
+                "FIS-S1-M2-T4: Miembro Inferior: Cadera a Pie"
             ],
-            "Módulo 3: Bioseguridad e Higiene": [
-                "FIS-S1-M3-T1: Preparación Higiénica de Cabina",
-                "FIS-S1-M3-T2: Desinfección de Camilla y Manos",
-                "FIS-S1-M3-T3: Aceites Seguros y Prueba Alergia",
-                "FIS-S1-M3-T4: Temperatura, Luz y Privacidad"
+            "Módulo 3: Fisiología Humana": [
+                "FIS-S1-M3-T1: Contracción Muscular y Energía",
+                "FIS-S1-M3-T2: Sistema Nervioso y Reflejos",
+                "FIS-S1-M3-T3: Respuestas Cardio-Respiratorias",
+                "FIS-S1-M3-T4: Inflamación y Reparación Tisular"
             ],
-            "Módulo 4: Ergonomía del Terapeuta": [
-                "FIS-S1-M4-T1: Postura Correcta Frente a Camilla",
-                "FIS-S1-M4-T2: Usar el Peso del Cuerpo",
-                "FIS-S1-M4-T3: Ejercicios para Cuidar tus Manos",
-                "FIS-S1-M4-T4: Descansos y Prevención de Fatiga"
+            "Módulo 4: Bioseguridad Clínica": [
+                "FIS-S1-M4-T1: Higiene y Desinfección de Camillas",
+                "FIS-S1-M4-T2: EPP y Control de Infecciones",
+                "FIS-S1-M4-T3: Ergonomía del Propio Terapeuta",
+                "FIS-S1-M4-T4: Seguridad del Paciente en Sala"
             ],
-            "Módulo 5: Ficha de Bienestar": [
-                "FIS-S1-M5-T1: Llenar Ficha de Usuario",
-                "FIS-S1-M5-T2: Contraindicaciones Absolutas",
-                "FIS-S1-M5-T3: Organizar Sesión Paso a Paso",
+            "Módulo 5: Ficha y Valoración": [
+                "FIS-S1-M5-T1: Entrevista Clínica Ordenada",
+                "FIS-S1-M5-T2: Mapa de Dolor (Escala EVA)",
+                "FIS-S1-M5-T3: Observación Postural Base",
                 "FIS-S1-M5-T4: Proyecto Integrador Básico (100 pts)"
             ]
         },
         "Semestre 2 — Nivel Técnico Auxiliar": {
-            "Módulo 6: Maniobras Base": [
-                "FIS-S2-M1-T1: Ritmo, Presión y Fluidez",
-                "FIS-S2-M1-T2: Roce Superficial y Profundo",
-                "FIS-S2-M1-T3: Amasamiento y Fricciones Seguras",
-                "FIS-S2-M1-T4: Cierre y Relajación Final"
+            "Módulo 6: Biomecánica Base": [
+                "FIS-S2-M1-T1: Ejes, Planos y Palancas Corporales",
+                "FIS-S2-M1-T2: Fuerzas, Carga y Movimiento",
+                "FIS-S2-M1-T3: Marcha Humana Normal (Fases)",
+                "FIS-S2-M1-T4: Postura Estática y Dinámica"
             ],
-            "Módulo 7: Espalda y Cuello": [
-                "FIS-S2-M2-T1: Tensión Común en Trapecios",
-                "FIS-S2-M2-T2: Secuencia Segura de Espalda",
-                "FIS-S2-M2-T3: Cuidado Extremo en Zona Cervical",
-                "FIS-S2-M2-T4: Respiración Guiada del Usuario"
+            "Módulo 7: Goniometría y Fuerza": [
+                "FIS-S2-M2-T1: Uso Correcto del Goniómetro",
+                "FIS-S2-M2-T2: Rangos Articulares Normales",
+                "FIS-S2-M2-T3: Escala de Fuerza Muscular (0–5)",
+                "FIS-S2-M2-T4: Registro Técnico de Mediciones"
             ],
-            "Módulo 8: Brazos y Piernas": [
-                "FIS-S2-M3-T1: Masaje Suave en Extremidades",
-                "FIS-S2-M3-T2: Alivio de Piernas Cansadas",
-                "FIS-S2-M3-T3: Masaje de Manos y Pies",
-                "FIS-S2-M3-T4: Contraindicaciones Vasculares"
+            "Módulo 8: Ergonomía Postural": [
+                "FIS-S2-M3-T1: Postura en Oficina y Estudio",
+                "FIS-S2-M3-T2: Higiene de Columna al Levantar",
+                "FIS-S2-M3-T3: Pausas Activas Empresariales",
+                "FIS-S2-M3-T4: Prevención de Dolor Cervical/Lumbar"
             ],
-            "Módulo 9: Masaje en Silla": [
-                "FIS-S2-M4-T1: Ventajas del Masaje Exprés",
-                "FIS-S2-M4-T2: Secuencia de 15 Min. en Silla",
-                "FIS-S2-M4-T3: Protocolo de Higiene Rápido",
-                "FIS-S2-M4-T4: Paquetes para Empresas Locales"
+            "Módulo 9: Terapia Manual (Ref.)": [
+                "FIS-S2-M4-T1: Indicaciones y Contraindicaciones",
+                "FIS-S2-M4-T2: Técnicas Superficiales Base",
+                "FIS-S2-M4-T3: Preparación del Tejido y Piel",
+                "FIS-S2-M4-T4: Cuándo NO Aplicar Terapia Manual"
             ],
-            "Módulo 10: Sesión Completa": [
-                "FIS-S2-M5-T1: Integrar Cuerpo Completo",
-                "FIS-S2-M5-T2: Comunicación Durante la Sesión",
-                "FIS-S2-M5-T3: Recomendación de Hidratación",
+            "Módulo 10: Movilidad Articular": [
+                "FIS-S2-M5-T1: Movilizaciones Pasivas y Activas",
+                "FIS-S2-M5-T2: Estiramientos Estáticos Seguros",
+                "FIS-S2-M5-T3: Respiración y Control Motor",
                 "FIS-S2-M5-T4: Proyecto Integrador Auxiliar (100 pts)"
             ]
         },
         "Semestre 3 — Nivel Técnico Medio I": {
-            "Módulo 11: Deportivo Preventivo": [
-                "FIS-S3-M1-T1: Diferencia Pre vs. Post Ejercicio",
-                "FIS-S3-M1-T2: Preparación Muscular Suave",
-                "FIS-S3-M1-T3: Descarga Post-Entreno (Sano)",
-                "FIS-S3-M1-T4: No Tratar Desgarros ni Fracturas"
+            "Módulo 11: Termo y Crioterapia": [
+                "FIS-S3-M1-T1: Calor Superficial: Efectos y Uso",
+                "FIS-S3-M1-T2: Frío Terapéutico en Lesiones",
+                "FIS-S3-M1-T3: Tiempos Seguros y Precauciones",
+                "FIS-S3-M1-T4: Contraindicaciones Térmicas"
             ],
-            "Módulo 12: Estiramientos Suaves": [
-                "FIS-S3-M2-T1: Principios de Estiramiento Seguro",
-                "FIS-S3-M2-T2: Estiramientos de Cuello y Hombros",
-                "FIS-S3-M2-T3: Cadera, Espalda y Piernas",
-                "FIS-S3-M2-T4: Respetar Siempre el Límite de Dolor"
+            "Módulo 12: Hidro y Vendaje": [
+                "FIS-S3-M2-T1: Beneficios de la Hidroterapia",
+                "FIS-S3-M2-T2: Seguridad e Higiene en Agua",
+                "FIS-S3-M2-T3: Vendaje Funcional Preventivo",
+                "FIS-S3-M2-T4: Taping Neuromuscular (Bases)"
             ],
-            "Módulo 13: Ergonomía Laboral": [
-                "FIS-S3-M3-T1: Postura en Computadora y Celular",
-                "FIS-S3-M3-T2: Higiene de Columna al Cargar Peso",
-                "FIS-S3-M3-T3: Rutina de Pausas Activas (5 Min.)",
-                "FIS-S3-M3-T4: Talleres para Oficinas y Negocios"
+            "Módulo 13: Electroterapia Base": [
+                "FIS-S3-M3-T1: Corrientes Analgésicas (TENS Ref.)",
+                "FIS-S3-M3-T2: Ultrasonido Terapéutico (Teoría)",
+                "FIS-S3-M3-T3: Seguridad Eléctrica y Electrodos",
+                "FIS-S3-M3-T4: Contraindicaciones Absolutas"
             ],
-            "Módulo 14: Adulto Mayor": [
-                "FIS-S3-M4-T1: Cambios Físicos en la Edad Mayor",
-                "FIS-S3-M4-T2: Prevención de Caídas en el Hogar",
-                "FIS-S3-M4-T3: Movilidad Suave Supervisada",
-                "FIS-S3-M4-T4: Empatía, Paciencia y Seguridad"
+            "Módulo 14: Ejercicio Guiado": [
+                "FIS-S3-M4-T1: Progresión de Carga Segura",
+                "FIS-S3-M4-T2: Fuerza, Equilibrio y Propiocepción",
+                "FIS-S3-M4-T3: Ayudas Técnicas (Muletas/Bastón)",
+                "FIS-S3-M4-T4: Diseño de Rutinas Simples"
             ],
-            "Módulo 15: Programa de Bienestar": [
-                "FIS-S3-M5-T1: Evaluación de Hábitos Posturales",
-                "FIS-S3-M5-T2: Armar Plan de Bienestar Semanal",
-                "FIS-S3-M5-T3: Registro de Sensación y Avances",
+            "Módulo 15: Adulto Mayor": [
+                "FIS-S3-M5-T1: Prevención de Caídas y Marcha",
+                "FIS-S3-M5-T2: Artrosis y Rigidez Articular",
+                "FIS-S3-M5-T3: Autonomía en Actividades Diarias",
                 "FIS-S3-M5-T4: Proyecto Integrador Medio I (100 pts)"
             ]
         },
         "Semestre 4 — Nivel Técnico Medio II": {
-            "Módulo 16: Apoyo en Consultorio": [
-                "FIS-S4-M1-T1: Rol de Asistente Bajo Dirección",
-                "FIS-S4-M1-T2: Agenda, Cobros y Sala Ordenada",
-                "FIS-S4-M1-T3: Registro de Asistencia y Fichas",
-                "FIS-S4-M1-T4: Ética y Confidencialidad Clínica"
+            "Módulo 16: Lesión Deportiva": [
+                "FIS-S4-M1-T1: Esguinces, Desgarros y Tendinitis",
+                "FIS-S4-M1-T2: Protocolo Inicial de Recuperación",
+                "FIS-S4-M1-T3: Retorno Gradual al Deporte",
+                "FIS-S4-M1-T4: Prevención y Calentamiento"
             ],
-            "Módulo 17: Agentes Físicos (Ref.)": [
-                "FIS-S4-M2-T1: Nociones de Frío vs. Calor",
-                "FIS-S4-M2-T2: Prevención de Quemaduras",
-                "FIS-S4-M2-T3: Cuándo NO Aplicar Calor/Frío",
-                "FIS-S4-M2-T4: Solo Bajo Indicación Profesional"
+            "Módulo 17: Rehab. Ortopédica": [
+                "FIS-S4-M2-T1: Post-Inmovilización y Fracturas",
+                "FIS-S4-M2-T2: Cuidado de Columna y Hernias (Ref.)",
+                "FIS-S4-M2-T3: Rodilla, Hombro y Tobillo",
+                "FIS-S4-M2-T4: Seguimiento Funcional Ordenado"
             ],
-            "Módulo 18: Gestión y Costos (Bs.)": [
-                "FIS-S4-M3-T1: Costo de Aceites, Toallas y Tiempo",
-                "FIS-S4-M3-T2: Tarifas de Sesiones y Bonos (Bs.)",
-                "FIS-S4-M3-T3: Agenda y Confirmación WhatsApp",
-                "FIS-S4-M3-T4: Control de Inventario e Higiene"
+            "Módulo 18: Neuro-Rehab. (Ref.)": [
+                "FIS-S4-M3-T1: Conceptos de ACV y Tono Muscular",
+                "FIS-S4-M3-T2: Transferencias Seguras en Cama",
+                "FIS-S4-M3-T3: Estimulación y Apoyo Familiar",
+                "FIS-S4-M3-T4: Coordinación con Equipo Médico"
             ],
-            "Módulo 19: Marketing Responsable": [
-                "FIS-S4-M4-T1: Explicar Beneficios Reales",
-                "FIS-S4-M4-T2: Nunca Prometer «Curar Enfermedad»",
-                "FIS-S4-M4-T3: Contenido Educativo de Postura",
-                "FIS-S4-M4-T4: Reseñas Reales y Confianza"
+            "Módulo 19: Gestión Clínica (Bs.)": [
+                "FIS-S4-M4-T1: Diseño de Sala y Equipamiento",
+                "FIS-S4-M4-T2: Costos, Tarifas y Agenda (Bs.)",
+                "FIS-S4-M4-T3: Ética en Comunicación y Marketing",
+                "FIS-S4-M4-T4: Documentación e Informes de Evolución"
             ],
-            "Módulo 20: Centro de Bienestar": [
-                "FIS-S4-M5-T1: Cabina en Casa vs. Domicilio",
-                "FIS-S4-M5-T2: Equipamiento Inicial (Bs.)",
-                "FIS-S4-M5-T3: Demostración Práctica Completa",
-                "FIS-S4-M5-T4: Proyecto Final y Defensa (100 pts)"
+            "Módulo 20: Base Universitaria": [
+                "FIS-S4-M5-T1: Síntesis de Competencias FIS",
+                "FIS-S4-M5-T2: Especialidades de la Fisioterapia",
+                "FIS-S4-M5-T3: Puente a Lic. Fisioterapia/Kinesiología",
+                "FIS-S4-M5-T4: Proyecto Final Medio II (100 pts)"
             ]
         }
     }
 };
+// ==================== ESTÁNDAR OFICIAL v22.2: PALETAS Y METADATOS ====================
+const ROMANS = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X",
+                "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX"];
 
-const PROMPT_AUDIO = `Actúen como presentadores expertos en tecnología y generen un análisis de audio extenso, profundo y muy completo. Identifiquen y extraigan automáticamente el tema principal del documento cargado. La conversación debe estar dirigida a todos los estudiantes y al público en general de la Academia Educativa EduConnectRuben.
-Directrices estrictas de locución y lenguaje:
-1. Secuencia de Apertura Obligatoria:
-•	Voz Masculina Primero: Es absolutamente obligatorio que el presentador MASCULINO sea el primero en hablar dando la bienvenida.
-•	Tema y Puntos Clave: Inmediatamente después de la bienvenida, anuncien con entusiasmo de qué van a hablar (el tema principal extraído del documento) y hagan un resumen rápido, claro y atractivo de los puntos más importantes que se analizarán.
-•	Identidad y Autoridad: Preséntense con total naturalidad como los locutores o presentadores expertos de este espacio. Aclaren al principio y al finalizar el audio que están analizando y desglosando una clase magistral íntegramente creada, diseñada y estructurada por el Profesor Rubén Condori, docente y fundador de la academia. Denle absolutamente todo el crédito inicial como el autor intelectual y guía de este material educativo.
-2. Estructura Pedagógica Obligatoria (Los 4 Momentos): A lo largo de la conversación, deben dividir, estructurar y mencionar explícitamente los cuatro momentos metodológicos en este orden: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN. Asegúrense de guiar a los estudiantes a través de cada uno de estos momentos, anunciando claramente de forma hablada cuando pasan de un momento a otro para que el estudiante no se confunda.
-3. Regla CRÍTICA de Lectura (Cero palabras de acción): Tienen ESTRICTAMENTE PROHIBIDO decir, escribir o incluir la palabra "pausa", "silencio", "respira" o usar corchetes con indicaciones. Si lo hacen, el motor de audio lo leerá en voz alta. Para generar silencios naturales, disminuir la velocidad o simular respiraciones, utilicen EXCLUSIVAMENTE puntos suspensivos (...) y comas.
-4. Restricción de idioma: Tienen terminantemente prohibido usar español de España. Cero uso de 'vosotros', 'os', 'sois', 'estáis', 'habéis', 'tenéis', 'podéis', 'vais', 'queréis', 'mirad', 'fijaos', 'haced', 'poned', 'escuchad', 'recordad', 'imaginad', 'pulsad', 'clicad', 'coged', 'chavales', 'hostia', 'guay', 'mola', 'flipa', 'curro', 'currar', 'ordenador', 'fichero', 'a por ello', 'vale'.
-5. Acento y Tono: Utilicen un español latino neutro, profesional y cálido, con un trato de 'ustedes' o 'tú'. El ritmo debe ser notoriamente pausado, tranquilo y reflexivo.
-6. Profundidad: Desglosen cada concepto paso a paso con analogías aplicadas al contexto de Santa Cruz, Bolivia.
-7. LÍMITE DE EXTENSIÓN (¡CRÍTICO!): Desarrollen la conversación de forma extremadamente exhaustiva, detallada y profunda para garantizar que el audio final generado alcance una duración obligatoria de 25 MINUTOS. Tienen estrictamente prohibido resumir, omitir detalles o hacer un audio corto. Explayen al máximo cada concepto.
-8. Cierre y Despedida: Al despedirse, es VITAL que vuelvan a mencionar al Profesor Rubén Condori, recordando a los estudiantes que esta sesión de audio fue posible gracias a su diseño curricular.`;
-
-
-const PROMPT_VIDEO = `¡REGLA DE MÁXIMA PRIORIDAD!: Todo el audio, la voz del narrador y los textos en pantalla deben generarse estrictamente en idioma español latino. Tienes terminantemente prohibido el inglés.
-Actúa como mi guionista técnico audiovisual experto. Identifica automáticamente el tema central del documento adjunto y convierte la teoría en un guion largo, completo y exhaustivo para una clase magistral en video dirigida a todos los estudiantes de la Academia Educativa EduConnectRuben, sin importar su nivel de conocimientos.
-Reglas de oro del guion:
-1.	Perfil del Presentador (Obligatorio): El narrador y presentador debe ser un HOMBRE (voz masculina adulta) de principio a fin.
-2.	Idioma y Tono: Español latinoamericano (Bolivia). Prohibido el español de España. Ritmo pausado y reflexivo.
-3.	Estructura Pedagógica Obligatoria (Los 4 Momentos): Es obligatorio que el guion se divida y mencione explícitamente los cuatro momentos metodológicos bolivianos en este orden: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN.
-4.	Secuencia de Apertura (Obligatoria):
-Paso 1: Anuncia el tema central y resume los puntos clave.
-Paso 2: Preséntate con naturalidad como el locutor experto encargado de la narración.
-Paso 3: Otorga el crédito absoluto: Menciona que esta clase ha sido íntegramente diseñada y estructurada por su autor intelectual, el Prof. Rubén Condori, docente y fundador de la academia. (Prohibido decir "no soy el profesor", simplemente asumir el rol de locutor).
-5.	LÍMITE DE EXTENSIÓN (¡CRÍTICO!): Debes generar EXACTAMENTE 25 escenas exhaustivas y detalladas. Tienes estrictamente prohibido generar menos de 25 escenas. El objetivo obligatorio es garantizar que el guion alcance una duración mínima de 25 MINUTOS de locución fluida. Explaya y profundiza cada concepto para no quedarte corto.
-Estructura requerida por cada escena:
-Para cada escena detallada, debes incluir obligatoriamente:
-•	[INDICACIÓN VISUAL]: Fondo del video siempre azul cielo. El título del tema y los nombres de los 4 momentos metodológicos (TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN) deben aparecer siempre en color ROJO y en tamaño grande al centro para evitar confusiones. Incluye detalles sobre código, diagramas y esquemas.
-•	[LOCUCIÓN DEL PRESENTADOR - VOZ MASCULINA]: Las palabras exactas que el narrador dirá en español. El narrador debe anunciar cada momento metodológico antes de explicarlo (Ej: "Pasemos ahora al momento de la TEORÍA...").
-•	[MARCAS DE RITMO Y TONO]: Indicaciones de dirección (no se leen en voz alta) como [Hablar lento] o [Acento cruceño/boliviano]. EXTREMA MODERACIÓN: Prohibido usar o repetir la palabra "pausa". Usa puntos suspensivos (...) para los silencios naturales dentro de la locución.
-Cierre del Video: Finaliza reforzando que todo el contenido técnico y curricular es autoría del Profesor Rubén Condori y despídete con calidez boliviana.`;
-
-const PROMPT_MAPA = `Actúa como mi asistente pedagógico. Identifica el tema principal de los documentos y genera un esquema conceptual en texto estrictamente vertical (de arriba hacia abajo).
-
-Aplica las siguientes reglas:
-
-Jerarquía visual: Usa sangrías, viñetas y saltos de línea para simular un mapa mental vertical. El tema principal debe ser el nodo superior.
-
-Conceptos integrados: Debajo de cada título o subtítulo, incluye una explicación breve (máximo 1 o 2 líneas).
-
-Exclusividad de fuente: Limítate a usar la información de los documentos cargados.`;
-
-const PROMPT_TARJETAS = `Actúa como mi asistente pedagógico experto. Identifica automáticamente el tema principal y los conceptos clave de cualquier documento cargado. Basado exclusivamente en esa información, genera EXACTAMENTE 15 TARJETAS DIDÁCTICAS para mis estudiantes de la Academia Educativa EduConnectRuben. Tienes prohibido generar una cantidad menor.
-
-REGLAS DE FORMATO ESTRICTAS:
-
-Idioma: Español latino (Bolivia). Terminantemente prohibido usar modismos de España.
-
-Parte delantera (Anverso - TIPO PREGUNTA OBLIGATORIO): Tienes prohibido poner solo títulos o fragmentos de código. El anverso debe formularse EXCLUSIVAMENTE como una pregunta de evaluación, corta y muy directa (ejemplo: "¿Para qué sirve exactamente esta herramienta/concepto?" o "¿Qué función cumple esta estructura en el sistema?").
-
-Parte trasera (Reverso): Tienes PROHIBIDO dar definiciones de diccionario aburridas. Responde a la pregunta con una explicación directa acompañada de una analogía práctica de la vida real que cualquier persona o estudiante en Santa Cruz entendería al instante.
-
-Longitud (CRÍTICO): El reverso debe tener como MÁXIMO 2 o 3 oraciones cortas. Debe ser rápido de leer y fácil de memorizar.`;
-
-const PROMPT_CUESTIONARIO = `Actúa como mi asistente de evaluación técnica. Identifica automáticamente el tema principal del documento adjunto y diseña un cuestionario de EXACTAMENTE 15 PREGUNTAS para mis estudiantes de la Academia Educativa EduConnectRuben.
-
-REGLAS ESTRICTAS DE EVALUACIÓN:
-
-Idioma y tono: Español latino (Bolivia). Dirígete a los estudiantes como 'ustedes'. Terminantemente prohibido usar modismos de España.
-
-Enfoque Práctico (Cero memorización): Tienes prohibido hacer preguntas teóricas de diccionario (Ej: "¿Qué es...?"). Diseña preguntas basadas en casos de estudio, depuración de errores lógicos o escenarios de la vida real que cualquier persona en Santa Cruz enfrentaría en su día a día.
-
-Variedad Obligatoria (5 de cada tipo): Debes generar exactamente 5 preguntas de Verdadero/Falso, 5 preguntas de Opción Múltiple (una sola respuesta correcta) y 5 preguntas de Selección Múltiple (varias respuestas correctas). Mezcla todos los tipos de forma aleatoria a lo largo de la evaluación.
-
-Trampas Técnicas (Distractores): Crea opciones incorrectas que no sean evidentes; deben representar errores comunes, de lógica o de sintaxis que suelen cometer los estudiantes y profesionales principiantes.
-
-Retroalimentación: Al final de cada pregunta, incluye una justificación técnica clara detallando por qué esa es la respuesta correcta y por qué los distractores fallan.
-
-Formato Limpio: Entrega el cuestionario estructurado en texto normal de lectura. Marca claramente la opción correcta. NO utilices formatos de código para exportar a plataformas virtuales (como Aiken o GIFT).`;
-
+const MODULE_PALETTES = {
+    1: {
+        name: "Rojo",
+        colorDesc: "Rojo carmesí editorial",
+        bg: "#FDEFEF",
+        bgBand: "#FADBD8",
+        bar: "#C62828",
+        dark: "#8E1B1B",
+        soft: "#FFF5F5",
+        border: "#F5B7B1",
+        text: "#2B0B0B",
+        muted: "#6E3535",
+        gold: "#FFE875",
+        darkBg: "#260909",
+        darkMid: "#471111",
+        glow: "#F87171",
+        softRgba: "rgba(198, 40, 40, 0.18)",
+        borderRgba: "rgba(248, 113, 113, 0.42)"
+    },
+    2: {
+        name: "Amarillo Bronce",
+        colorDesc: "Amarillo bronce cálido",
+        bg: "#FEF7DC",
+        bgBand: "#FBECC0",
+        bar: "#B7790A",
+        dark: "#7C4E04",
+        soft: "#FFFBEB",
+        border: "#E8CF84",
+        text: "#2B1B04",
+        muted: "#6E521C",
+        gold: "#FFE875",
+        darkBg: "#241704",
+        darkMid: "#452B06",
+        glow: "#FBBF24",
+        softRgba: "rgba(183, 121, 10, 0.18)",
+        borderRgba: "rgba(251, 191, 36, 0.42)"
+    },
+    3: {
+        name: "Verde",
+        colorDesc: "Verde esmeralda educativo",
+        bg: "#E9F7EE",
+        bgBand: "#D1F2DF",
+        bar: "#1E8449",
+        dark: "#11522D",
+        soft: "#F2FBF5",
+        border: "#A9DFBF",
+        text: "#0B2917",
+        muted: "#2E6042",
+        gold: "#FFE875",
+        darkBg: "#062113",
+        darkMid: "#0D3D23",
+        glow: "#34D399",
+        softRgba: "rgba(30, 132, 73, 0.18)",
+        borderRgba: "rgba(52, 211, 153, 0.42)"
+    },
+    4: {
+        name: "Azul",
+        colorDesc: "Azul real profesional",
+        bg: "#EAF1FF",
+        bgBand: "#D4E4FC",
+        bar: "#1A56C4",
+        dark: "#0F357D",
+        soft: "#F4F8FF",
+        border: "#A8C5F5",
+        text: "#0B1B3A",
+        muted: "#334F80",
+        gold: "#FFE875",
+        darkBg: "#071936",
+        darkMid: "#0F2F66",
+        glow: "#60A5FA",
+        softRgba: "rgba(26, 86, 196, 0.20)",
+        borderRgba: "rgba(96, 165, 250, 0.44)"
+    },
+    5: {
+        name: "Violeta",
+        colorDesc: "Violeta real creativo",
+        bg: "#F1EBFF",
+        bgBand: "#E8DBFF",
+        bar: "#6D28D9",
+        dark: "#4C1D95",
+        soft: "#F5F1FF",
+        border: "#C4B5FD",
+        text: "#1E1036",
+        muted: "#543D7A",
+        gold: "#FFE875",
+        darkBg: "#1B0A36",
+        darkMid: "#321266",
+        glow: "#A78BFA",
+        softRgba: "rgba(109, 40, 217, 0.22)",
+        borderRgba: "rgba(167, 139, 250, 0.46)"
+    }
+};
 
 function formatText(text) {
-    return text.replace(/_/g, ' ');
+    return text.replace(/_/g, " ");
 }
 
-function generateSlidePrompt(carrera, nivel, modulo, tema = "") {
-    let trato = "Técnico";
-    if (nivel.toLowerCase().includes("básico")) trato = "Técnico Básico";
-    else if (nivel.toLowerCase().includes("auxiliar")) trato = "Técnico Auxiliar";
-    else if (nivel.toLowerCase().includes("medio ii")) trato = "Técnico Medio II";
-    else if (nivel.toLowerCase().includes("medio i")) trato = "Técnico Medio I";
+function getModuleMeta(carrera, nivel, modulo, tema = "") {
+    const careerCodeMatch = (carrera || "").match(/\[([A-Z]{2,4})\]/);
+    const careerCode = careerCodeMatch ? careerCodeMatch[1] : "EDU";
+    const careerClean = (carrera || "").replace(/^\d+\.\s*\[[A-Z]{2,4}\]\s*/i, "").trim() || "Tu Carrera Oficial";
 
+    let semNum = 1;
+    let nivelCorto = "Técnico Básico";
+    const nl = (nivel || "").toLowerCase();
+    if (nl.includes("semestre 2") || nl.includes("auxiliar")) { semNum = 2; nivelCorto = "Técnico Auxiliar"; }
+    else if (nl.includes("semestre 4") || nl.includes("medio ii")) { semNum = 4; nivelCorto = "Técnico Medio II"; }
+    else if (nl.includes("semestre 3") || nl.includes("medio i")) { semNum = 3; nivelCorto = "Técnico Medio I"; }
+
+    const modMatch = (modulo || "").match(/Módulo\s*(\d+)/i);
+    const rawModNum = modMatch ? parseInt(modMatch[1], 10) : 1;
+    const modGlobal = rawModNum <= 5 && semNum > 1 ? ((semNum - 1) * 5 + rawModNum) : rawModNum;
+    const colorIdx = ((modGlobal - 1) % 5) + 1;
+    const modLocal = colorIdx;
+    const modRoman = ROMANS[modGlobal] || String(modGlobal);
+    const modTitle = (modulo || "").replace(/^Módulo\s*\d+:\s*/i, "").trim() || "Módulo";
+
+    const palette = MODULE_PALETTES[colorIdx] || MODULE_PALETTES[4];
+    const modCode = `${careerCode}-S${semNum}-M${modLocal}`;
+
+    const temaCodeMatch = (tema || "").match(/^([A-Z]{2,4}-S\d+-M\d+-T\d+):\s*(.*)$/i);
+    const temaCode = temaCodeMatch ? temaCodeMatch[1] : modCode;
+    const temaClean = temaCodeMatch ? temaCodeMatch[2].trim() : (tema ? tema.trim() : "");
+
+    const headerTxt = `MÓDULO ${modRoman}: ${modTitle}   |   PROF: Rubén Condori L.`;
+    const footerTxt = `CARRERA: ${careerClean}   |   [PÁG.]   |   NIVEL: ${nivelCorto}`;
     const gestion = new Date().getFullYear();
-    const temaLimpio = tema ? tema.replace(/^[A-Z]{2,4}-S\d+-M\d+-T\d+:\s*/i, "") : "";
-    const introTema = tema
-        ? `Desarrolla una presentación de diapositivas extensa, profesional, visualmente espectacular y de altísimo impacto enfocada específicamente en el tema "${temaLimpio}" (${tema}), basándote en los documentos cargados.`
-        : `Identifica automáticamente el tema central de los documentos cargados para estructurar una presentación de diapositivas extensa, profesional, visualmente espectacular y de altísimo impacto.`;
-    const lineaTemaDatos = tema ? `\n- Tema: ${tema}` : "";
-    const tituloCaratula = tema
-        ? `1. Título del Tema (Arriba y al Centro): Usa exactamente "${temaLimpio}" en tamaño EXTRAGRANDE, negrita, color BLANCO brillante (#FFFFFF) con sutil resplandor o línea de acento en CELESTE neón (#38BDF8) para máximo contraste sobre el fondo azul oscuro.`
-        : `1. Título del Tema (Arriba y al Centro): En tamaño EXTRAGRANDE, negrita, color BLANCO brillante (#FFFFFF) con sutil resplandor o línea de acento en CELESTE neón (#38BDF8) para máximo contraste sobre el fondo azul oscuro.`;
 
-    return `Actúa como mi asistente experto en diseño curricular técnico-tecnológico y director de arte visual. ${introTema}
-
-DATOS DEL MÓDULO:
-- Carrera: ${carrera}
-- Nivel: ${trato}
-- ${modulo}${lineaTemaDatos}
-- Academia: EduConnectRuben
-- Profesor: Rubén Condori
-- Gestión: ${gestion}
-
-REGLAS ESTRICTAS DE REDACCIÓN Y FORMATO:
-• Restricción de idioma: Todo en español latino (Bolivia). Terminantemente prohibido el español de España.
-• Extensión Obligatoria (ANTI-RESUMEN): LÍMITE ESTRICTO: Debes generar EXACTAMENTE 15 DIAPOSITIVAS en total, ni una más, ni una menos. Tienes prohibido sobrepasar o no alcanzar este número exacto. Divide estas 15 diapositivas proporcionalmente entre los momentos metodológicos, asegurando que el momento de TEORÍA sea el más extenso y profundo.
-• Momentos Metodológicos: Estructura la clase estrictamente en este orden: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN. Los títulos de estos momentos deben ir en MAYÚSCULAS, CENTRADOS y en color ROJO CORAL luminoso (#F87171) para que resalten con fuerza y elegancia sobre el fondo oscuro.
-• Dirección Visual ESPECTACULAR (Tema Oscuro Tecnológico):
-  - Fondo obligatorio en TODAS las diapositivas (incluida la carátula): degradado elegante en AZUL OSCURO profundo (azul medianoche #0B132B hacia azul pizarra #162447), con sutiles acentos de luz azul/celeste difuminados en las esquinas y estilo moderno tipo "glassmorphism" (tarjetas translúcidas oscuras con borde fino iluminado). Prohibidos fondos blancos, claros o grises planos.
-  - Contraste garantizado: texto principal siempre en BLANCO suave (#F8FAFC), títulos de sección en CELESTE neón (#38BDF8), detalles clave en AMARILLO dorado (#FACC15) y acentos positivos en VERDE esmeralda (#34D399).
-  - Tipografía moderna sans-serif (estilo Inter, Montserrat o Poppins), limpia, jerarquizada y con amplio espacio respirable. Evita saturar la pantalla con párrafos largos.
-• Adaptación Curricular: Si el documento es teórico, propón actividades prácticas y de producción acordes al contexto real de cualquier estudiante o profesional en Santa Cruz, Bolivia y Latinoamérica.
-
-FORMATO OBLIGATORIO DE LA CARÁTULA (DIAPOSITIVA 1):
-La carátula debe verse cinematográfica e impactante, ocupando el 90% de la diapositiva, con la información centrada dentro de un diseño equilibrado y organizado de forma vertical (en filas):
-${tituloCaratula}
-2. Módulo (Fila destacada en una cápsula o banda translúcida): La palabra "Módulo:" en color ROJO CORAL (#F87171) y el nombre "${modulo.replace(/^Módulo\s*\d+:\s*/i, '')}" en color CELESTE brillante (#38BDF8) (en tamaño más grande que los siguientes datos).
-3. Datos Informativos (En filas separadas, una debajo de otra, con excelente legibilidad):
-   • Academia: (Etiqueta en ROJO CORAL #F87171) EduConnectRuben (Respuesta en CELESTE neón #38BDF8)
-   • Carrera: (Etiqueta en ROJO CORAL #F87171) ${carrera} (Respuesta en VERDE esmeralda #34D399)
-   • Nivel: (Etiqueta en ROJO CORAL #F87171) ${trato} (Respuesta en BLANCO azulado #E0F2FE)
-   • Profesor: (Etiqueta en ROJO CORAL #F87171) Rubén Condori (Respuesta en AMARILLO dorado #FACC15)
-   • Gestión: (Etiqueta en ROJO CORAL #F87171) ${gestion} (Respuesta en VERDE esmeralda #34D399)
-4. Apoyo Visual: Describe la inclusión de dos imágenes o ilustraciones tecnológicas modernas y medianas (estilo 3D/neón sobre fondo oscuro) situadas simétricamente a los lados del bloque de texto.
-
-ESTRUCTURA DE LAS SIGUIENTES DIAPOSITIVAS (2 a 15):
-Organizadas estrictamente por los Momentos Metodológicos (TEORÍA → PRÁCTICA → VALORACIÓN → PRODUCCIÓN), cada una debe incluir:
-🖥️ 1. Texto Visual (Para la pantalla): Exactamente de 4 a 5 viñetas técnicas, precisas y de alto impacto (texto en blanco suave #F8FAFC sobre tarjetas translúcidas oscuras). Títulos en color CELESTE neón (#38BDF8) y una sugerencia breve de gráfico, diagrama, icono o esquema moderno.
-🎤 2. Notas del Orador (Para el Prof. Rubén Condori): Redacta el guion de apoyo en primera persona. Usa un lenguaje técnico pero cercano, profesional y muy comprensible, manteniendo la calidez característica de Bolivia. Explica con profundidad el contenido para que el estudiante no solo lea la pantalla, sino que comprenda la lógica técnica.`;
+    return {
+        carrera, careerCode, careerClean,
+        nivel, semNum, nivelCorto,
+        modulo, modGlobal, modLocal, modRoman, modTitle, modCode,
+        tema, temaCode, temaClean,
+        headerTxt, footerTxt, gestion, palette
+    };
 }
 
+function buildVisualBlock(meta, visualStyle) {
+    const p = meta.palette;
+    if (visualStyle === "dark") {
+        return `• PALETA OFICIAL DEL MÓDULO ${meta.modRoman} (${p.name.toUpperCase()} — MODO OSCURO CINEMATOGRÁFICO):
+  - Fondo obligatorio en TODAS las láminas/escenas: degradado elegante de ${p.darkBg} hacia ${p.darkMid} con destellos sutiles en ${p.bar} y ${p.glow} (estilo moderno "glassmorphism", tarjetas translúcidas oscuras con borde fino ${p.borderRgba}). Prohibidos fondos blancos, grises planos o colores de otro módulo.
+  - Jerarquía y contraste: texto principal en blanco suave (#F8FAFC), títulos en ${p.glow} luminoso, datos clave y acentos destacados en AMARILLO DORADO (${p.gold}) y detalles de apoyo en blanco limpio (#E2E8F0).
+• ENCABEZADO Y PIE EDITORIAL EDUCONNECTRUBÉN v22.2:
+  - Franja superior fija (${p.bar}): "${meta.headerTxt}" (etiqueta "MÓDULO ${meta.modRoman}:" y "PROF:" en dorado ${p.gold}; esquina derecha reservada para el sello circular de la academia).
+  - Pie de página inferior curvo (${p.dark} / ${p.bar}): "${meta.footerTxt}" con el número de página dentro de un óvalo central con borde blanco.`;
+    }
+    return `• PALETA OFICIAL DEL MÓDULO ${meta.modRoman} (${p.name.toUpperCase()} — ESTILO PASTEL OFICIAL v22.2):
+  - Fondo obligatorio en TODAS las láminas/escenas: color pastel oficial ${p.bg} (con bandas suaves ${p.bgBand}), idéntico al libro oficial de este módulo. Prohibido usar colores de otro módulo (solo se usa ${p.name}).
+  - Barras, títulos y acentos: barra principal ${p.bar}, títulos y barra oscura ${p.dark}, tarjetas limpias en blanco (#FFFFFF) o suave (${p.soft}) con borde fino (${p.border}) y barra vertical izquierda en ${p.bar}.
+  - Contraste garantizado: texto principal en ${p.text}, subtítulos/pies en ${p.muted}, etiquetas clave sobre barra oscura en AMARILLO DORADO (${p.gold}).
+• ENCABEZADO Y PIE EDITORIAL EDUCONNECTRUBÉN v22.2:
+  - Franja superior fija (${p.bar} con línea inferior ${p.dark}): "${meta.headerTxt}" (etiquetas "MÓDULO ${meta.modRoman}:" y "PROF:" en dorado ${p.gold}; esquina derecha reservada para el sello circular oficial).
+  - Pie de página inferior curvo (${p.dark} / ${p.bar}): "${meta.footerTxt}" con el número de página dentro de un óvalo central ${p.bar} de borde blanco.`;
+}
+
+// ==================== GENERADORES DINÁMICOS (8 TABS) ====================
+function generateSlidePrompt(meta, visualStyle = "pastel") {
+    const p = meta.palette;
+    const temaIntro = meta.temaClean
+        ? `enfocada específicamente en el tema "${meta.temaClean}" (${meta.temaCode})`
+        : `abarcando los conceptos esenciales del Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    const tituloCaratula = meta.temaClean ? meta.temaClean : meta.modTitle;
+    const subtituloDatos = meta.temaClean ? `\n- Tema: ${meta.temaCode}: ${meta.temaClean}` : "";
+    const colorTextoCaratula = visualStyle === "dark" ? "#FFFFFF" : p.dark;
+
+    return `Actúa como diseñador curricular experto y director de arte visual de la Academia Educativa "EduConnectRubén". Desarrolla una presentación de diapositivas extensa, clara, didáctica y visualmente espectacular ${temaIntro}, basándote EXCLUSIVAMENTE en los documentos cargados.
+
+DATOS OFICIALES DEL MÓDULO (ESTÁNDAR v22.2):
+- Carrera: ${meta.careerClean} (${meta.careerCode})
+- Nivel / Semestre: ${meta.nivelCorto} — Semestre ${meta.semNum} de 4
+- Módulo: MÓDULO ${meta.modRoman} — ${meta.modTitle} (Color ${p.name} · ${meta.modCode})${subtituloDatos}
+- Academia: EduConnectRuben (100% Gratuita)
+- Autor y Profesor: Prof. Rubén Condori Lazo · Bolivia
+- Gestión: ${meta.gestion}
+
+REGLAS ESTRICTAS DE CONTENIDO Y FORMATO:
+• Idioma: Español latinoamericano neutro (Bolivia). Terminantemente prohibido usar español de España (vosotros, vale, ordenador, etc.).
+• Extensión exacta: Genera EXACTAMENTE 15 DIAPOSITIVAS en total (ni una más ni una menos). Haz que TEORÍA sea el momento más completo y detallado.
+• Orden pedagógico obligatorio (Los 4 Momentos Bolivianos): TEORÍA → PRÁCTICA → VALORACIÓN → PRODUCCIÓN. Cada transición lleva una insignia o título destacado en ${p.bar} / dorado ${p.gold}.
+• Adaptación a la carrera: Todo ejemplo, ejercicio, metáfora e ilustración debe ser 100% propio de la carrera "${meta.careerClean}" y realista para estudiantes de Bolivia y Latinoamérica.
+• Tipografía limpia sans-serif (Inter / Poppins / Montserrat), jerarquía clara, cero párrafos muro.
+
+DIRECCIÓN VISUAL OBLIGATORIA:
+${buildVisualBlock(meta, visualStyle)}
+
+CARÁTULA (DIAPOSITIVA 1):
+- Título principal arriba y al centro en tamaño extragrande (${colorTextoCaratula}): "${tituloCaratula}".
+- Cápsula destacada de módulo (${p.bar} con texto blanco/dorado): "MÓDULO ${meta.modRoman}: ${meta.modTitle}  •  Color ${p.name}".
+- Datos limpios en filas: Academia: EduConnectRuben | Carrera: ${meta.careerClean} | Nivel: ${meta.nivelCorto} | Código: ${meta.temaCode} | Profesor: Prof. Rubén Condori Lazo | Gestión: ${meta.gestion}.
+- Imagen principal: ilustración o escena profesional acorde específicamente a "${tituloCaratula}" de la carrera "${meta.careerClean}", armonizada con la paleta ${p.name}.
+
+DIAPOSITIVAS 2 A 15 (ESTRUCTURA POR LÁMINA):
+1. [Texto Visual en pantalla]: De 4 a 5 viñetas claras y directas en tarjetas limpias + 1 sugerencia visual concreta (diagrama, comparativa, paso a paso o escena ilustrada del tema en tonos ${p.name}).
+2. [Notas del Orador — Prof. Rubén Condori Lazo]: Explicación en primera persona, cercana, paciente y clara (contexto real de Bolivia), que profundice el porqué y cómo se aplica en la práctica.`;
+}
+
+function generateInfografiaPrompt(meta, visualStyle = "pastel") {
+    const p = meta.palette;
+    const foco = meta.temaClean ? `"${meta.temaClean}" (${meta.temaCode})` : `Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    return `Crea una infografía educativa vertical u horizontal de altísima calidad visual, editorial y súper clara sobre ${foco}, basada exclusivamente en los documentos cargados de la Academia Educativa "EduConnectRubén".
+
+DATOS DE CABECERA:
+- Título grande: ${meta.temaClean || meta.modTitle}
+- Subtítulo: ${meta.careerClean} · ${meta.nivelCorto} · MÓDULO ${meta.modRoman} (${p.name})
+- Etiqueta de código en esquina: ${meta.temaCode}
+- Crédito inferior: Academia Educativa “EduConnectRubén” · Prof. Rubén Condori Lazo · ${meta.gestion}
+
+ESTILO Y COLOR OBLIGATORIO (MÓDULO ${meta.modRoman} — ${p.name.toUpperCase()}):
+${buildVisualBlock(meta, visualStyle)}
+
+ESTRUCTURA VISUAL DE LA INFOGRAFÍA:
+1. Encabezado limpio con título directo, subtítulo breve y una insignia de color ${p.bar}.
+2. Bloques visuales numerados siguiendo el tema (máximo 4 a 6 pasos o comparativas claras, con iconos/ilustraciones coherentes con "${meta.careerClean}").
+3. Mini-resumen de los 4 Momentos (Teoría clave, Paso práctico, Utilidad real en Bolivia, Meta de producción).
+4. Recuadro inferior "Idea clave" con borde ${p.bar} y texto corto fácil de recordar.
+• Idioma: 100% español latino (Bolivia). Cero texto en inglés, cero faltas ortográficas, máximo contraste y espacio respirable.`;
+}
+
+function generateAudioPrompt(meta) {
+    const p = meta.palette;
+    const foco = meta.temaClean
+        ? `el tema "${meta.temaClean}" (${meta.temaCode}) del Módulo ${meta.modRoman}: ${meta.modTitle}`
+        : `el Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    return `Actúen como presentadores expertos y didácticos en "${meta.careerClean}" y generen un análisis de audio (podcast educativo) extenso, cálido, profundo y sumamente claro sobre ${foco}, dirigido a todos los estudiantes de la Academia Educativa "EduConnectRubén".
+
+CONTEXTO OFICIAL DEL MATERIAL:
+- Carrera: ${meta.careerClean} (${meta.careerCode})
+- Nivel: ${meta.nivelCorto} (Semestre ${meta.semNum} de 4)
+- Módulo: MÓDULO ${meta.modRoman} — ${meta.modTitle} (Color ${p.name} · ${meta.modCode})
+- Referencia: ${meta.temaCode}
+
+DIRECTRICES ESTRICTAS DE LOCUCIÓN Y PEDAGOGÍA:
+1. Apertura obligatoria:
+   • Voz masculina primero: el presentador MASCULINO abre dando la bienvenida con calidez.
+   • Anuncien de inmediato el tema central (${meta.temaClean || meta.modTitle}) y un resumen atractivo de sus puntos clave.
+   • Crédito absoluto: aclaren al inicio y al final que están explicando una clase íntegramente creada, diseñada y estructurada por el Prof. Rubén Condori Lazo, fundador de la Academia Educativa EduConnectRubén.
+2. Orden pedagógico obligatorio (Los 4 Momentos): Estructuren y anuncien en voz alta cada momento en este orden exacto: TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN.
+3. Regla CRÍTICA de lectura (cero palabras de acción): Tienen ESTRICTAMENTE PROHIBIDO decir, escribir o incluir "pausa", "silencio", "respira" o corchetes de dirección. Para respiraciones y silencios naturales usen EXCLUSIVAMENTE puntos suspensivos (...) y comas.
+4. Idioma y tono: Español latinoamericano neutro (Bolivia). Terminantemente prohibido usar español de España (vosotros, os, vale, ordenador, haced, mirad, etc.). Traten al estudiante de "tú" o "ustedes" con ritmo pausado, tranquilo y motivador.
+5. Contextualización real: Expliquen cada concepto paso a paso con ejemplos y analogías cotidianas de Bolivia y Latinoamérica propias de "${meta.careerClean}" (no asuman tecnología si no corresponde a la carrera).
+6. Extensión máxima (¡CRÍTICO!): Desarrollen cada concepto con máxima profundidad, ejemplos reales, errores frecuentes y términos del mini-glosario para lograr un episodio largo y completo (20 a 30 minutos; prohibido resumir rápido).
+7. Cierre cálido: Repitan el nombre del Prof. Rubén Condori Lazo y animen a completar la práctica del módulo ${meta.modRoman} (${meta.temaCode}).`;
+}
+
+function generateVideoOverviewPrompt(meta, visualStyle = "pastel") {
+    const p = meta.palette;
+    const foco = meta.temaClean ? `"${meta.temaClean}" (${meta.temaCode})` : `Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    return `¡REGLA DE MÁXIMA PRIORIDAD!: Todo el audio, la voz del narrador y los textos en pantalla deben generarse estrictamente en idioma español latinoamericano (Bolivia). Prohibido el inglés y el español de España.
+
+Crea un Video Overview visual, claro, moderno y profesional sobre ${foco} para la Academia Educativa "EduConnectRubén" (basado exclusivamente en las fuentes cargadas).
+
+DATOS DEL VIDEO:
+- Carrera: ${meta.careerClean} (${meta.careerCode}) · ${meta.nivelCorto}
+- Módulo: MÓDULO ${meta.modRoman} — ${meta.modTitle} (Color ${p.name})
+- Código: ${meta.temaCode}
+- Autor intelectual: Prof. Rubén Condori Lazo · Gestión ${meta.gestion}
+
+DIRECCIÓN VISUAL DEL VIDEO (MISMO COLOR DEL MÓDULO ${meta.modRoman} — ${p.name.toUpperCase()}):
+${buildVisualBlock(meta, visualStyle)}
+- Las ilustraciones, diagramas y ejemplos en pantalla deben pertenecer directamente a "${meta.careerClean}" y a "${meta.temaClean || meta.modTitle}".
+
+ESTRUCTURA Y LOCUCIÓN:
+1. Narrador: Voz masculina adulta, tono tranquilo, claro y cercano (ritmo pausado, estilo Bolivia).
+2. Apertura: Saludo + título del tema + crédito explícito al Prof. Rubén Condori Lazo (autor y fundador de EduConnectRubén).
+3. Recorrido exacto por los 4 Momentos bolivianos (anunciar cada título en grande con color ${p.bar} / dorado ${p.gold}): TEORÍA → PRÁCTICA → VALORACIÓN → PRODUCCIÓN.
+4. Enfoque práctico: Incluye los conceptos esenciales, un ejemplo real de Bolivia, los errores más comunes a evitar y la meta final del tema.
+5. Cierre: Mensaje motivador y agradecimiento al Prof. Rubén Condori Lazo.`;
+}
+
+function generateGuion30Prompt(meta, visualStyle = "pastel") {
+    const p = meta.palette;
+    const foco = meta.temaClean ? `"${meta.temaClean}" (${meta.temaCode})` : `Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    return `Actúa como guionista audiovisual senior de la Academia Educativa "EduConnectRubén". Basándote EXCLUSIVAMENTE en los documentos cargados, redacta el guion COMPLETO para una clase magistral en video de 30 MINUTOS (aprox. 4.200 a 4.500 palabras de locución natural) sobre ${foco}.
+
+DATOS OFICIALES:
+- Carrera: ${meta.careerClean} (${meta.careerCode}) · ${meta.nivelCorto}
+- Módulo: MÓDULO ${meta.modRoman} — ${meta.modTitle} (Color ${p.name} · ${meta.modCode})
+- Código: ${meta.temaCode} · Gestión ${meta.gestion}
+- Autor intelectual: Prof. Rubén Condori Lazo
+
+ESTILO VISUAL OBLIGATORIO PARA TODAS LAS ESCENAS (${p.name.toUpperCase()}):
+${buildVisualBlock(meta, visualStyle)}
+
+REGLAS DEL GUION (30 MINUTOS · 25 ESCENAS NUMERADAS):
+• Idioma: Español latino (Bolivia). Prohibido el inglés y el español de España.
+• Presentador: Hombre (voz masculina adulta), cercano, didáctico y con ritmo pausado.
+• Distribución de tiempo (EXACTA — 25 escenas = 30 min):
+  - Escenas 1–2 (2 min): Apertura, gancho, resumen y crédito al Prof. Rubén Condori Lazo.
+  - Escenas 3–14 (15 min): 1. TEORÍA profunda (conceptos, esquemas, ejemplos reales de Bolivia, errores frecuentes y mini-glosario).
+  - Escenas 15–19 (6 min): 2. PRÁCTICA guiada paso a paso.
+  - Escenas 20–22 (3 min): 3. VALORACIÓN (mini-casos reales y criterio profesional).
+  - Escenas 23–25 (4 min): 4. PRODUCCIÓN (evidencia/evaluación de 100 pts) + cierre motivador citando al Prof. Rubén Condori Lazo.
+• Formato obligatorio por cada escena:
+  - [ESCENA # · MM:SS–MM:SS · MOMENTO]
+  - [INDICACIÓN VISUAL]: Color de fondo (${visualStyle === "dark" ? p.darkBg : p.bg}), barra ${p.bar}, encabezado "${meta.headerTxt}", pie "${meta.footerTxt}", y descripción clara del gráfico/escena propia de "${meta.careerClean}".
+  - [LOCUCIÓN — VOZ MASCULINA]: Texto exacto palabra por palabra para leer en voz alta. Prohibido escribir "pausa" o "silencio" en la locución; usa puntos suspensivos (...) para respiraciones naturales.`;
+}
+
+function generateMapaPrompt(meta) {
+    const p = meta.palette;
+    const foco = meta.temaClean ? `"${meta.temaClean}" (${meta.temaCode})` : `Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    return `Actúa como asistente pedagógico de la Academia Educativa "EduConnectRubén". Genera un mapa mental / esquema conceptual estrictamente VERTICAL (de arriba hacia abajo) sobre ${foco}, basado EXCLUSIVAMENTE en los documentos cargados.
+
+DATOS:
+- Carrera: ${meta.careerClean} · Nivel: ${meta.nivelCorto}
+- Módulo: MÓDULO ${meta.modRoman} — ${meta.modTitle} (Color ${p.name} · ${meta.temaCode})
+
+REGLAS:
+1. Nodo raíz superior: ${meta.temaClean || meta.modTitle}.
+2. Organiza las ramas principales en el orden exacto de los 4 Momentos: TEORÍA → PRÁCTICA → VALORACIÓN → PRODUCCIÓN (incluyendo Errores Frecuentes y Términos Clave del mini-glosario).
+3. Jerarquía visual limpia con sangrías, viñetas y saltos de línea.
+4. Debajo de cada concepto agrega 1 explicación ultra-clara (máx. 1 a 2 líneas) en español latino (Bolivia).
+5. Cero información inventada fuera de los documentos cargados.`;
+}
+
+function generateTarjetasPrompt(meta, count = "15", diff = "Medio") {
+    const p = meta.palette;
+    const foco = meta.temaClean ? `"${meta.temaClean}" (${meta.temaCode})` : `Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    return `Actúa como asistente pedagógico experto de la Academia Educativa "EduConnectRubén". Basado exclusivamente en las fuentes cargadas sobre ${foco} (${meta.careerClean} · ${meta.nivelCorto} · MÓDULO ${meta.modRoman} ${p.name}), genera EXACTAMENTE ${count} TARJETAS DIDÁCTICAS (nivel de dificultad: ${diff}).
+
+REGLAS ESTRICTAS:
+1. Idioma: Español latino (Bolivia). Prohibido el español de España.
+2. Cobertura equilibrada: incluye preguntas de los 4 Momentos (TEORÍA, PRÁCTICA, VALORACIÓN y PRODUCCIÓN), al menos 2 tarjetas de "Errores Frecuentes" y al menos 3 términos clave del mini-glosario del tema.
+3. Anverso (PREGUNTA OBLIGATORIA): nunca pongas solo un título suelto. Escribe una pregunta directa, concreta y pensada para nivel ${diff}.
+4. Reverso (RESPUESTA + ANALOGÍA): prohibidas definiciones aburridas de diccionario. Responde con claridad técnica + 1 ejemplo o analogía cotidiana de Bolivia/Latinoamérica propia de "${meta.careerClean}".
+5. Brevedad: máximo 2 a 3 oraciones cortas por reverso para memorizar rápido.
+6. Incluye al final el código de referencia: ${meta.temaCode}.`;
+}
+
+function generateCuestionarioPrompt(meta, count = "15", diff = "Medio") {
+    const p = meta.palette;
+    const foco = meta.temaClean ? `"${meta.temaClean}" (${meta.temaCode})` : `Módulo ${meta.modRoman}: "${meta.modTitle}" (${meta.modCode})`;
+    const qPerType = count === "10" ? "3 de Verdadero/Falso, 4 de Opción Múltiple y 3 de Selección Múltiple"
+                   : count === "20" ? "6 de Verdadero/Falso, 8 de Opción Múltiple y 6 de Selección Múltiple"
+                   : "5 de Verdadero/Falso, 5 de Opción Múltiple y 5 de Selección Múltiple";
+    return `Actúa como evaluador técnico de la Academia Educativa "EduConnectRubén". Basándote exclusivamente en los documentos cargados sobre ${foco} (${meta.careerClean} · ${meta.nivelCorto} · MÓDULO ${meta.modRoman} ${p.name}), diseña un cuestionario práctico de EXACTAMENTE ${count} PREGUNTAS (nivel de dificultad: ${diff}), alineado a la Parte A (50 pts) del estándar oficial v22.2.
+
+REGLAS ESTRICTAS DE EVALUACIÓN:
+1. Idioma y trato: Español latino (Bolivia). Trato de "ustedes". Prohibido el español de España.
+2. Enfoque práctico (cero memorización): prohibido preguntar "¿Qué es...?" de diccionario. Plantea casos reales, decisiones técnicas o detección de errores cotidianos de "${meta.careerClean}" en Bolivia y Latinoamérica.
+3. Variedad obligatoria (${count} preguntas mezcladas): ${qPerType}.
+4. Distractores realistas: las opciones incorrectas deben reflejar errores reales y frecuentes de principiantes.
+5. Retroalimentación completa: al final de cada pregunta indica claramente la respuesta correcta y explica brevemente por qué es correcta y por qué fallan las demás opciones.
+6. Formato limpio de lectura (NO usar sintaxis Aiken ni GIFT). Código: ${meta.temaCode}.`;
+}
+
+// ==================== UTILIDADES DE COPIADO Y TEMA VISUAL ====================
 function copyTextWithFallback(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
         return navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
@@ -2239,19 +2459,57 @@ function fallbackCopy(text) {
     });
 }
 
-// Inicialización y eventos DOM
+function applyModuleTheme(meta) {
+    const root = document.documentElement;
+    const themeMeta = document.getElementById("meta-theme-color");
+    if (!meta) {
+        root.style.setProperty("--mod-bar", "#0ea5e9");
+        root.style.setProperty("--mod-dark", "#0369a1");
+        root.style.setProperty("--mod-glow", "#38bdf8");
+        root.style.setProperty("--mod-gold", "#ffe875");
+        root.style.setProperty("--mod-soft", "rgba(14, 165, 233, 0.16)");
+        root.style.setProperty("--mod-border", "rgba(56, 189, 248, 0.35)");
+        if (themeMeta) themeMeta.setAttribute("content", "#0ea5e9");
+        return;
+    }
+    const p = meta.palette;
+    root.style.setProperty("--mod-bar", p.bar);
+    root.style.setProperty("--mod-dark", p.dark);
+    root.style.setProperty("--mod-glow", p.glow);
+    root.style.setProperty("--mod-gold", p.gold);
+    root.style.setProperty("--mod-soft", p.softRgba);
+    root.style.setProperty("--mod-border", p.borderRgba);
+    if (themeMeta) themeMeta.setAttribute("content", p.bar);
+}
+
+// ==================== INICIALIZACIÓN Y EVENTOS DOM ====================
+const STORAGE_KEY = "educonnect-prompts-v8-state";
+
 document.addEventListener("DOMContentLoaded", () => {
     const selCarrera = document.getElementById("carrera-select");
     const selNivel = document.getElementById("nivel-select");
     const selModulo = document.getElementById("modulo-select");
     const selTema = document.getElementById("tema-select");
 
-    // Poblar prompts estáticos
-    document.getElementById("text-audio").innerText = PROMPT_AUDIO;
-    document.getElementById("text-video").innerText = PROMPT_VIDEO;
-    document.getElementById("text-mapa").innerText = PROMPT_MAPA;
-    document.getElementById("text-tarjetas").innerText = PROMPT_TARJETAS;
-    document.getElementById("text-cuestionario").innerText = PROMPT_CUESTIONARIO;
+    const statusBar = document.getElementById("module-status-bar");
+    const colorBadge = document.getElementById("mod-color-badge");
+    const codePill = document.getElementById("mod-code-pill");
+    const titlePreview = document.getElementById("mod-title-preview");
+    const swBg = document.getElementById("sw-bg");
+    const swBar = document.getElementById("sw-bar");
+    const swDark = document.getElementById("sw-dark");
+    const swGold = document.getElementById("sw-gold");
+
+    const styleToggleBtn = document.getElementById("style-toggle-btn");
+    const styleToggleIcon = document.getElementById("style-toggle-icon");
+    const styleToggleLabel = document.getElementById("style-toggle-label");
+
+    const tarjetasCount = document.getElementById("tarjetas-count");
+    const tarjetasDiff = document.getElementById("tarjetas-diff");
+    const quizCount = document.getElementById("quiz-count");
+    const quizDiff = document.getElementById("quiz-diff");
+
+    let visualStyle = "pastel";
 
     // Poblar carreras
     for (const carrera in currData) {
@@ -2261,132 +2519,256 @@ document.addEventListener("DOMContentLoaded", () => {
         selCarrera.add(option);
     }
 
-    // Al cambiar carrera
-    selCarrera.addEventListener("change", function() {
-        selNivel.innerHTML = '<option value="">Selecciona un nivel...</option>';
-        selModulo.innerHTML = '<option value="">Selecciona un módulo...</option>';
-        selTema.innerHTML = '<option value="">Todo el módulo...</option>';
+    function populateNiveles(carrera) {
+        selNivel.innerHTML = `<option value="">Selecciona un semestre...</option>`;
+        selModulo.innerHTML = `<option value="">Selecciona un módulo...</option>`;
+        selTema.innerHTML = `<option value="">Todo el módulo...</option>`;
         selModulo.disabled = true;
         selTema.disabled = true;
-
-        if (this.value) {
+        if (carrera && currData[carrera]) {
             selNivel.disabled = false;
-            for (const nivel in currData[this.value]) {
-                const option = document.createElement("option");
-                option.value = nivel;
-                option.text = formatText(nivel);
-                selNivel.add(option);
+            for (const nivel in currData[carrera]) {
+                const opt = document.createElement("option");
+                opt.value = nivel;
+                opt.text = formatText(nivel);
+                selNivel.add(opt);
             }
         } else {
             selNivel.disabled = true;
         }
-        updateDynamicPrompt();
-    });
+    }
 
-    // Al cambiar nivel
-    selNivel.addEventListener("change", function() {
-        selModulo.innerHTML = '<option value="">Selecciona un módulo...</option>';
-        selTema.innerHTML = '<option value="">Todo el módulo...</option>';
+    function populateModulos(carrera, nivel) {
+        selModulo.innerHTML = `<option value="">Selecciona un módulo...</option>`;
+        selTema.innerHTML = `<option value="">Todo el módulo...</option>`;
         selTema.disabled = true;
-
-        if (this.value) {
+        if (carrera && nivel && currData[carrera]?.[nivel]) {
             selModulo.disabled = false;
-            const modulos = currData[selCarrera.value][this.value];
-            for (const modulo in modulos) {
-                const option = document.createElement("option");
-                option.value = modulo;
-                option.text = formatText(modulo);
-                selModulo.add(option);
+            for (const modulo in currData[carrera][nivel]) {
+                const opt = document.createElement("option");
+                opt.value = modulo;
+                opt.text = formatText(modulo);
+                selModulo.add(opt);
             }
         } else {
             selModulo.disabled = true;
         }
-        updateDynamicPrompt();
-    });
+    }
 
-    // Al cambiar módulo
-    selModulo.addEventListener("change", function() {
-        selTema.innerHTML = '<option value="">Todo el módulo...</option>';
-
-        if (this.value) {
+    function populateTemas(carrera, nivel, modulo) {
+        selTema.innerHTML = `<option value="">Todo el módulo...</option>`;
+        if (carrera && nivel && modulo && currData[carrera]?.[nivel]?.[modulo]) {
             selTema.disabled = false;
-            const temas = currData[selCarrera.value][selNivel.value][this.value];
-            temas.forEach((tema) => {
-                const option = document.createElement("option");
-                option.value = tema;
-                option.text = formatText(tema);
-                selTema.add(option);
+            currData[carrera][nivel][modulo].forEach((tema) => {
+                const opt = document.createElement("option");
+                opt.value = tema;
+                opt.text = formatText(tema);
+                selTema.add(opt);
             });
         } else {
             selTema.disabled = true;
         }
-        updateDynamicPrompt();
-    });
+    }
 
-    // Al cambiar tema (opcional)
-    selTema.addEventListener("change", function() {
-        updateDynamicPrompt();
-    });
+    function saveState() {
+        try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                carrera: selCarrera.value,
+                nivel: selNivel.value,
+                modulo: selModulo.value,
+                tema: selTema.value,
+                visualStyle,
+                tarjetasCount: tarjetasCount.value,
+                tarjetasDiff: tarjetasDiff.value,
+                quizCount: quizCount.value,
+                quizDiff: quizDiff.value
+            }));
+        } catch (_) {}
+    }
 
-    function updateDynamicPrompt() {
+    function restoreState() {
+        try {
+            const raw = localStorage.getItem(STORAGE_KEY);
+            if (!raw) return;
+            const s = JSON.parse(raw);
+            if (s.visualStyle === "dark" || s.visualStyle === "pastel") {
+                visualStyle = s.visualStyle;
+                updateStyleButton();
+            }
+            if (s.tarjetasCount) tarjetasCount.value = s.tarjetasCount;
+            if (s.tarjetasDiff) tarjetasDiff.value = s.tarjetasDiff;
+            if (s.quizCount) quizCount.value = s.quizCount;
+            if (s.quizDiff) quizDiff.value = s.quizDiff;
+
+            if (s.carrera && currData[s.carrera]) {
+                selCarrera.value = s.carrera;
+                populateNiveles(s.carrera);
+                if (s.nivel && currData[s.carrera][s.nivel]) {
+                    selNivel.value = s.nivel;
+                    populateModulos(s.carrera, s.nivel);
+                    if (s.modulo && currData[s.carrera][s.nivel][s.modulo]) {
+                        selModulo.value = s.modulo;
+                        populateTemas(s.carrera, s.nivel, s.modulo);
+                        if (s.tema && currData[s.carrera][s.nivel][s.modulo].includes(s.tema)) {
+                            selTema.value = s.tema;
+                        }
+                    }
+                }
+            }
+        } catch (_) {}
+    }
+
+    function updateStyleButton() {
+        if (visualStyle === "dark") {
+            styleToggleIcon.textContent = "🌙";
+            styleToggleLabel.textContent = "Oscuro Cine";
+        } else {
+            styleToggleIcon.textContent = "🎨";
+            styleToggleLabel.textContent = "Pastel v22.2";
+        }
+    }
+
+    function updateAllPrompts() {
         const carrera = selCarrera.value;
         const nivel = selNivel.value;
         const modulo = selModulo.value;
         const tema = selTema.value;
 
-        // Update Diapositivas
-        const elDiapos = document.getElementById("text-diapositivas");
-        if (carrera && nivel && modulo) {
-            elDiapos.innerText = generateSlidePrompt(carrera, nivel, modulo, tema);
-            elDiapos.style.color = "#f8fafc";
-        } else {
-            elDiapos.innerText = "Selecciona una Carrera, Nivel y Módulo (y opcionalmente un Tema) para generar el prompt dinámico de Diapositivas.";
-            elDiapos.style.color = "#94a3b8";
+        const ready = Boolean(carrera && nivel && modulo);
+        const ids = [
+            "text-diapositivas", "text-infografia", "text-audio", "text-video",
+            "text-guion30", "text-mapa", "text-tarjetas", "text-cuestionario"
+        ];
+
+        if (!ready) {
+            applyModuleTheme(null);
+            statusBar.hidden = true;
+            const msg = "Selecciona Carrera, Semestre y Módulo arriba (y opcionalmente un Tema) para generar automáticamente todos los prompts con el color oficial del módulo.";
+            ids.forEach(id => {
+                const el = document.getElementById(id);
+                el.innerText = msg;
+                el.style.color = "#94a3b8";
+            });
+            saveState();
+            return;
         }
+
+        const meta = getModuleMeta(carrera, nivel, modulo, tema);
+        applyModuleTheme(meta);
+
+        // Actualizar barra visual del módulo activo
+        statusBar.hidden = false;
+        colorBadge.textContent = `MÓDULO ${meta.modRoman} · ${meta.palette.name.toUpperCase()}`;
+        codePill.textContent = meta.temaCode;
+        titlePreview.textContent = meta.temaClean ? meta.temaClean : meta.modTitle;
+        swBg.style.background = visualStyle === "dark" ? meta.palette.darkBg : meta.palette.bg;
+        swBar.style.background = meta.palette.bar;
+        swDark.style.background = meta.palette.dark;
+        swGold.style.background = meta.palette.gold;
+
+        // Generar los 8 prompts dinámicos sincronizados
+        const map = {
+            "text-diapositivas": generateSlidePrompt(meta, visualStyle),
+            "text-infografia": generateInfografiaPrompt(meta, visualStyle),
+            "text-audio": generateAudioPrompt(meta),
+            "text-video": generateVideoOverviewPrompt(meta, visualStyle),
+            "text-guion30": generateGuion30Prompt(meta, visualStyle),
+            "text-mapa": generateMapaPrompt(meta),
+            "text-tarjetas": generateTarjetasPrompt(meta, tarjetasCount.value, tarjetasDiff.value),
+            "text-cuestionario": generateCuestionarioPrompt(meta, quizCount.value, quizDiff.value)
+        };
+
+        for (const id in map) {
+            const el = document.getElementById(id);
+            el.innerText = map[id];
+            el.style.color = "#f1f5f9";
+        }
+        saveState();
     }
 
-    // Tabs logic
+    // Eventos de selección en cascada
+    selCarrera.addEventListener("change", () => {
+        populateNiveles(selCarrera.value);
+        updateAllPrompts();
+    });
+    selNivel.addEventListener("change", () => {
+        populateModulos(selCarrera.value, selNivel.value);
+        updateAllPrompts();
+    });
+    selModulo.addEventListener("change", () => {
+        populateTemas(selCarrera.value, selNivel.value, selModulo.value);
+        updateAllPrompts();
+    });
+    selTema.addEventListener("change", updateAllPrompts);
+
+    // Toggle Pastel v22.2 vs Oscuro Cinematográfico
+    styleToggleBtn.addEventListener("click", () => {
+        visualStyle = visualStyle === "pastel" ? "dark" : "pastel";
+        updateStyleButton();
+        updateAllPrompts();
+        showToast(visualStyle === "pastel" ? "🎨 Estilo Pastel Oficial v22.2" : "🌙 Estilo Oscuro Cinematográfico");
+    });
+
+    // Controles de Tarjetas y Cuestionario
+    [tarjetasCount, tarjetasDiff, quizCount, quizDiff].forEach(el => {
+        el.addEventListener("change", updateAllPrompts);
+    });
+
+    // Tabs
     const tabs = document.querySelectorAll(".tab-btn");
     const contents = document.querySelectorAll(".tab-content");
-
     tabs.forEach(tab => {
         tab.addEventListener("click", () => {
             tabs.forEach(t => t.classList.remove("active"));
             contents.forEach(c => c.classList.remove("active"));
-
             tab.classList.add("active");
             document.getElementById(tab.getAttribute("data-target")).classList.add("active");
         });
     });
 
-    // Copy logic
-    const copyBtns = document.querySelectorAll(".copy-btn");
+    // Toast + Copy
     const toast = document.getElementById("toast");
     let toastTimer;
-
     function showToast(message, isError = false) {
         toast.textContent = message;
-        toast.style.background = isError ? "#ef4444" : "#10b981";
+        toast.style.background = isError ? "#ef4444" : (selModulo.value ? getModuleMeta(selCarrera.value, selNivel.value, selModulo.value, selTema.value).palette.bar : "#10b981");
         toast.classList.add("show");
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-            toast.classList.remove("show");
-        }, 2000);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
     }
 
-    copyBtns.forEach(btn => {
+    function requireSelection() {
+        if (!selCarrera.value || !selNivel.value || !selModulo.value) {
+            showToast("Selecciona Carrera, Semestre y Módulo primero.", true);
+            return false;
+        }
+        return true;
+    }
+
+    document.querySelectorAll(".copy-btn").forEach(btn => {
         btn.addEventListener("click", () => {
-            const targetId = btn.getAttribute("data-target");
-            const textToCopy = document.getElementById(targetId).innerText;
-
-            if (targetId === "text-diapositivas" && (!selCarrera.value || !selNivel.value || !selModulo.value)) {
-                showToast("Selecciona Carrera, Nivel y Módulo primero.", true);
-                return;
-            }
-
+            if (!requireSelection()) return;
+            const textToCopy = document.getElementById(btn.getAttribute("data-target")).innerText;
             copyTextWithFallback(textToCopy)
-                .then(() => showToast("¡Copiado al portapapeles!"))
+                .then(() => showToast("¡Prompt copiado al portapapeles!"))
                 .catch(() => showToast("No se pudo copiar automáticamente.", true));
         });
     });
+
+    document.querySelectorAll(".open-nb-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+            if (!requireSelection()) return;
+            const textToCopy = document.getElementById(btn.getAttribute("data-target")).innerText;
+            copyTextWithFallback(textToCopy)
+                .then(() => {
+                    showToast("¡Copiado! Abriendo NotebookLM...");
+                    window.open("https://notebooklm.google.com/", "_blank", "noopener,noreferrer");
+                })
+                .catch(() => window.open("https://notebooklm.google.com/", "_blank", "noopener,noreferrer"));
+        });
+    });
+
+    // Restaurar última selección (si no hay ninguna, mostrar estado inicial limpio)
+    restoreState();
+    updateAllPrompts();
 });
