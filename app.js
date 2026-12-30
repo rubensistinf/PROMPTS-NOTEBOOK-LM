@@ -1,5 +1,5 @@
 const currData = {
-    "1. [IA] Inteligencia Artificial": {
+    "1. [IA] Inteligencia Artificial, Agentes y Automatización": {
         "Semestre 1 — Nivel Técnico Básico": {
             "Módulo 1: Fundamentos de IA": [
                 "IA-S1-M1-T1: Qué es la IA y cómo funciona el Cerebro (Modelos)",
@@ -129,7 +129,7 @@ const currData = {
             ]
         }
     },
-    "2. [SIS] Sistemas Informáticos": {
+    "2. [SIS] Sistemas Informáticos, Bases de Datos y Nube": {
         "Semestre 1 — Nivel Técnico Básico": {
             "Módulo 1: Fundamentos de Sistemas": [
                 "SIS-S1-M1-T1: Qué es un Sistema Informático (EPS)",
@@ -1689,7 +1689,7 @@ const currData = {
             ]
         }
     },
-    "14. [ENF] Enfermería": {
+    "14. [ENF] Enfermería, Salud Comunitaria y Auxilios": {
         "Semestre 1 — Nivel Técnico Básico": {
             "Módulo 1: Ética y Bioseguridad": [
                 "ENF-S1-M1-T1: Rol de la Enfermería y Ética",
@@ -1819,7 +1819,7 @@ const currData = {
             ]
         }
     },
-    "15. [VET] Veterinaria": {
+    "15. [VET] Veterinaria, Sanidad Animal y Producción": {
         "Semestre 1 — Nivel Técnico Básico": {
             "Módulo 1: Ética Animal": [
                 "VET-S1-M1-T1: Historia y Rol de la Veterinaria",
@@ -1949,7 +1949,7 @@ const currData = {
             ]
         }
     },
-    "16. [FIS] Fisioterapia": {
+    "16. [FIS] Fisioterapia, Kinesiología y Rehabilitación": {
         "Semestre 1 — Nivel Técnico Básico": {
             "Módulo 1: Ética y Rol Fisio.": [
                 "FIS-S1-M1-T1: Historia y Campo de la Fisioterapia",
